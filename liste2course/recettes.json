@@ -1,0 +1,2345 @@
+[
+  {
+    "name": "Bruschetta",
+    "categorie":"Plat chaud",
+    "image":"https://media.istockphoto.com/id/1344945761/photo/italian-bruschetta-on-a-rustic-wood-cutting-board.jpg?s=612x612&w=0&k=20&c=y89pq6SvE9KTi9XqNq8q4rzSlNYD-TFDnuxZ_PsME-k=",
+    "ingredients": [
+      {"item": "Pain ciabatta", "quantity": "1 baguette (250 g)", "portions": 4},
+      {"item": "Tomates", "quantity": "4 moyennes (400 g)", "portions": 4},
+      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+      {"item": "Basilic frais", "quantity": "10 feuilles", "portions": 4},
+      {"item": "Huile d’olive", "quantity": "3 c. à soupe (45 ml)", "portions": 4},
+      {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+    ]
+  },
+  {
+    "name": "Guacamole",
+    "categorie":"Entrée",
+    "image":"data:image/jpeg;base64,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",
+    "ingredients": [
+      {"item": "Avocats mûrs", "quantity": "3 (450 g)", "portions": 4},
+      {"item": "Tomates", "quantity": "2 moyennes (200 g)", "portions": 4},
+      {"item": "Oignon rouge", "quantity": "1 petit (70 g)", "portions": 4},
+      {"item": "Jus de citron vert", "quantity": "2 c. à soupe (30 ml)", "portions": 4},
+      {"item": "Coriandre fraîche", "quantity": "5 g", "portions": 4},
+      {"item": "Sel", "quantity": "1/2 c. à café", "portions": 4}
+    ]
+  },
+  {
+    "name": "Samosas",
+    "categorie":"Plat chaud",
+    "image":"https://freshchoice.imgix.net/assets/recipes/samosarecipe.jpg",
+    "ingredients": [
+      {"item": "Pâte filo", "quantity": "6 feuilles", "portions": 4},
+      {"item": "Pommes de terre", "quantity": "300 g", "portions": 4},
+      {"item": "Petits pois", "quantity": "100 g", "portions": 4},
+      {"item": "Carotte", "quantity": "1 moyenne (80 g)", "portions": 4},
+      {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+      {"item": "Gingembre râpé", "quantity": "1 c. à café", "portions": 4},
+      {"item": "Cumin", "quantity": "1 c. à café", "portions": 4},
+      {"item": "Huile", "quantity": "2 c. à soupe", "portions": 4},
+      {"item": "Sel", "quantity": "1/2 c. à café", "portions": 4}
+    ]
+  },
+  {
+    "name": "Falafels",
+    "categorie":"Plat chaud",
+    "image":"https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2023/10/Falafel-main-2.jpg",
+    "ingredients": [
+      {"item": "Pois chiches secs", "quantity": "250 g", "portions": 4},
+      {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+      {"item": "Persil frais", "quantity": "15 g", "portions": 4},
+      {"item": "Coriandre fraîche", "quantity": "10 g", "portions": 4},
+      {"item": "Cumin", "quantity": "1 c. à café", "portions": 4},
+      {"item": "Levure chimique", "quantity": "1/2 c. à café", "portions": 4},
+      {"item": "Huile pour friture", "quantity": "500 ml", "portions": 4}
+    ]
+  },
+  {
+    "name": "Tapenade d’olives",
+    "categorie":"Entrée",
+    "image":"https://media.ccmbg.com/tc/7966899529/1000337",
+    "ingredients": [
+      {"item": "Olives noires", "quantity": "200 g", "portions": 4},
+      {"item": "Câpres", "quantity": "1 c. à soupe (15 g)", "portions": 4},
+      {"item": "Filets d’anchois", "quantity": "4", "portions": 4},
+      {"item": "Ail", "quantity": "1 gousse", "portions": 4},
+      {"item": "Huile d’olive", "quantity": "50 ml", "portions": 4}
+    ]
+  },
+  {
+    "name": "Ceviche",
+    "categorie":"Entrée",
+    "image":"https://images.immediate.co.uk/production/volatile/sites/57/2024/11/131120241731517434.jpeg?quality=90&resize=556,505",
+    "ingredients": [
+      {"item": "Filet de poisson blanc", "quantity": "400 g", "portions": 4},
+      {"item": "Citron vert", "quantity": "4 (100 ml de jus)", "portions": 4},
+      {"item": "Oignon rouge", "quantity": "1 petit (70 g)", "portions": 4},
+      {"item": "Piment", "quantity": "1 petit", "portions": 4},
+      {"item": "Coriandre fraîche", "quantity": "5 g", "portions": 4},
+      {"item": "Sel", "quantity": "1/2 c. à café", "portions": 4}
+    ]
+  },
+  {
+    "name": "Edamame",
+    "categorie":"Entrée",
+    "image":"https://media.istockphoto.com/id/1398335874/fr/photo/edamame-cuit-à-la-vapeur-saupoudré-de-sel-de-mer.jpg?s=612x612&w=0&k=20&c=xWZXDzjPu4_BixHqvyLRZRGydQEOqqIKyfz0x89R-2I=",
+    "ingredients": [
+      {"item": "Fèves de soja", "quantity": "300 g", "portions": 4},
+      {"item": "Sel", "quantity": "1 c. à café", "portions": 4},
+      {"item": "Eau", "quantity": "1 L", "portions": 4}
+    ]
+  },
+  {
+    "name": "Empanadas",
+    "categorie":"Plat chaud",
+    "image":"https://uploads.lebonbon.fr/source/2022/december/2004165/shutterstock-2186105579_1_2000.jpg",
+    "ingredients": [
+      {"item": "Pâte brisée", "quantity": "1 rouleau (250 g)", "portions": 4},
+      {"item": "Viande hachée", "quantity": "200 g", "portions": 4},
+      {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+      {"item": "Poivron rouge", "quantity": "1 petit (50 g)", "portions": 4},
+      {"item": "Olive verte", "quantity": "50 g", "portions": 4},
+      {"item": "Œuf", "quantity": "1", "portions": 4},
+      {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+    ]
+  },
+  {
+    "name": "Dolmas",
+    "categorie":"Entrée",
+    "image":"https://www.grutto.com/storage/recipes/fr/Beef/Dolmas.jpg",
+    "ingredients": [
+      {"item": "Feuilles de vigne", "quantity": "12", "portions": 4},
+      {"item": "Riz", "quantity": "100 g", "portions": 4},
+      {"item": "Oignon", "quantity": "1 petit (70 g)", "portions": 4},
+      {"item": "Persil", "quantity": "10 g", "portions": 4},
+      {"item": "Huile d’olive", "quantity": "3 c. à soupe (45 ml)", "portions": 4},
+      {"item": "Sel", "quantity": "1/2 c. à café", "portions": 4}
+    ]
+  },
+  {
+    "name": "Nachos au fromage",
+    "categorie":"Plat chaud",
+    "image":"https://www.emmi-kaltbach.com/.imaging/flex/crop/749x424/dam/Brands/Kaltbach/Recipes/Teaser-M/Kaltbach-Rezepte-20211111.jpg",
+    "ingredients": [
+      {"item": "Chips de maïs", "quantity": "200 g", "portions": 4},
+      {"item": "Fromage cheddar râpé", "quantity": "150 g", "portions": 4},
+      {"item": "Jalapeños", "quantity": "2 petits (30 g)", "portions": 4},
+      {"item": "Salsa", "quantity": "100 g", "portions": 4}
+    ]
+  },
+  {
+      "name": "Tagine de poulet aux abricots",
+      "categorie":"Plat chaud",
+      "image":"https://www.apero-bordeaux.fr/wp-content/uploads/2024/03/20240320_65fa49af51176.jpg",
+      "ingredients": [
+        {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+        {"item": "Abricots secs", "quantity": "150 g", "portions": 4},
+        {"item": "Oignon", "quantity": "100 g", "portions": 4},
+        {"item": "Amandes", "quantity": "50 g", "portions": 4},
+        {"item": "Bouillon de volaille", "quantity": "200 ml", "portions": 4},
+        {"item": "Huile d’olive", "quantity": "2 c. à soupe", "portions": 4},
+        {"item": "Cannelle", "quantity": "1 c. à café", "portions": 4},
+        {"item": "Gingembre", "quantity": "1 c. à café", "portions": 4},
+        {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+      ]
+    },
+    {
+      "name": "Hachis Parmentier",
+      "categorie":"Plat chaud",
+      "image":"https://recipe30.com/wp-content/uploads/2018/01/parmentier-848x477.jpg",
+      "ingredients": [
+        {"item": "Purée de pommes de terre", "quantity": "500 g", "portions": 4},
+        {"item": "Viande hachée", "quantity": "400 g", "portions": 4},
+        {"item": "Oignon", "quantity": "100 g", "portions": 4},
+        {"item": "Lait", "quantity": "100 ml", "portions": 4},
+        {"item": "Beurre", "quantity": "20 g", "portions": 4},
+        {"item": "Fromage râpé", "quantity": "50 g", "portions": 4},
+        {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+      ]
+    },
+    {
+      "name": "Riz sauté aux légumes",
+      "categorie":"Plat chaud",
+      "image":"https://assets.afcdn.com/recipe/20200724/112850_w1024h576c1cx4944cy2388cxt0cyt0cxb7360cyb4912.webp",
+      "ingredients": [
+        {"item": "Riz cuit", "quantity": "200 g", "portions": 4},
+        {"item": "Carottes", "quantity": "100 g", "portions": 4},
+        {"item": "Poivron", "quantity": "100 g", "portions": 4},
+        {"item": "Courgette", "quantity": "100 g", "portions": 4},
+        {"item": "Oignon", "quantity": "50 g", "portions": 4},
+        {"item": "Sauce soja", "quantity": "2 c. à soupe", "portions": 4},
+        {"item": "Huile", "quantity": "2 c. à soupe", "portions": 4}
+      ]
+    },
+    {
+      "name": "Salade grecque",
+      "categorie":"Entrée",
+      "image":"https://www.finedininglovers.fr/sites/default/files/recipe_content_images/salade-grecque.jpg",
+      "ingredients": [
+        {"item": "Tomates", "quantity": "200 g", "portions": 4},
+        {"item": "Concombre", "quantity": "150 g", "portions": 4},
+        {"item": "Olives noires", "quantity": "50 g", "portions": 4},
+        {"item": "Feta", "quantity": "100 g", "portions": 4},
+        {"item": "Oignon rouge", "quantity": "50 g", "portions": 4},
+        {"item": "Huile d’olive", "quantity": "2 c. à soupe", "portions": 4},
+        {"item": "Origan", "quantity": "1 c. à café", "portions": 4}
+      ]
+    },
+    {
+      "name": "Quiche aux épinards",
+      "categorie":"Plat chaud",
+      "image":"https://cache.marieclaire.fr/data/photo/w1200_h630_c17/66/recette-tarte-rustique-epinard-emmental.jpg",
+      "ingredients": [
+        {"item": "Pâte brisée", "quantity": "1 rouleau", "portions": 4},
+        {"item": "Épinards frais", "quantity": "200 g", "portions": 4},
+        {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+        {"item": "Œufs", "quantity": "3", "portions": 4},
+        {"item": "Fromage râpé", "quantity": "50 g", "portions": 4},
+        {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+      ]
+    },
+    {
+      "name": "Soupe de lentilles",
+      "categorie":"Plat chaud",
+      "image":"https://images.radio-canada.ca/v1/alimentation/recette/4x3/soupe-lentilles-marocaine-mijoteuse.jpeg",
+      "ingredients": [
+        {"item": "Lentilles", "quantity": "200 g", "portions": 4},
+        {"item": "Carottes", "quantity": "100 g", "portions": 4},
+        {"item": "Oignon", "quantity": "50 g", "portions": 4},
+        {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+        {"item": "Bouillon de légumes", "quantity": "500 ml", "portions": 4},
+        {"item": "Huile d’olive", "quantity": "1 c. à soupe", "portions": 4},
+        {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+      ]
+    },
+    {
+      "name": "Tacos au poulet",
+      "categorie":"Plat chaud",
+      "image":"https://www.reghalal.com/app/uploads/2021/05/Tacos_aiguillettes_de_poulet_halal_poivrons_et_sauce_salsa_Reghalal.jpg",
+      "ingredients": [
+        {"item": "Tortillas", "quantity": "4", "portions": 4},
+        {"item": "Blancs de poulet", "quantity": "300 g", "portions": 4},
+        {"item": "Laitue", "quantity": "50 g", "portions": 4},
+        {"item": "Tomates", "quantity": "50 g", "portions": 4},
+        {"item": "Fromage râpé", "quantity": "50 g", "portions": 4},
+        {"item": "Salsa", "quantity": "50 g", "portions": 4}
+      ]
+    },
+    {
+      "name": "Pâtes au pesto",
+      "categorie":"Plat chaud",
+      "image":"https://media.soscuisine.com/images/recettes/large/682.jpg",
+      "ingredients": [
+        {"item": "Pâtes", "quantity": "200 g", "portions": 4},
+        {"item": "Basilic frais", "quantity": "30 g", "portions": 4},
+        {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+        {"item": "Parmesan", "quantity": "50 g", "portions": 4},
+        {"item": "Huile d’olive", "quantity": "3 c. à soupe", "portions": 4},
+        {"item": "Pignons de pin", "quantity": "20 g", "portions": 4},
+        {"item": "Sel et poivre", "quantity": "selon goût", "portions": 4}
+      ]
+    },
+    {
+      "name": "Burger végétarien",
+      "categorie":"Plat chaud",
+      "image":"https://accro.fr/wp-content/uploads/2021/08/accro-recette-burger-vegetarien-1-1600x800-c-default.jpg",
+      "ingredients": [
+        {"item": "Pain à burger", "quantity": "2", "portions": 4},
+        {"item": "Steak végétal", "quantity": "2", "portions": 4},
+        {"item": "Salade", "quantity": "50 g", "portions": 4},
+        {"item": "Tomates", "quantity": "50 g", "portions": 4},
+        {"item": "Cheddar", "quantity": "50 g", "portions": 4},
+        {"item": "Sauce burger", "quantity": "2 c. à soupe", "portions": 4}
+      ]
+    },
+    {
+      "name": "Smoothie aux fruits rouges",
+      "categorie":"Dessert",
+      "image":"https://chefrecettes.s3.eu-west-3.amazonaws.com/recettes/605de6e445b44430e6ecbaae8ff5c116c9f49cef9fd87.jpeg",
+      "ingredients": [
+        {"item": "Fruits rouges", "quantity": "200 g", "portions": 4},
+        {"item": "Banane", "quantity": "1", "portions": 4},
+        {"item": "Yaourt nature", "quantity": "150 g", "portions": 4},
+        {"item": "Lait", "quantity": "100 ml", "portions": 4},
+        {"item": "Miel", "quantity": "1 c. à soupe", "portions": 4}
+      ]
+    },
+    {
+        "name": "Salade César",
+        "categorie": "Entrée",
+        "image":"https://www.cookomix.com/wp-content/uploads/2022/07/salade-cesar-thermomix.jpg",
+        "ingredients": [
+          {"item":"Salade romaine","quantity":"1 grosse"},
+          {"item":"Poulet grillé","quantity":"200 g"},
+          {"item":"Croûtons","quantity":"50 g"},
+          {"item":"Parmesan","quantity":"40 g"}
+        ]
+      },
+      {
+        "name": "Pâtes carbonara",
+        "categorie": "Plat chaud",
+        "image":"https://cache.marieclaire.fr/data/photo/w1200_h630_c17/60/recettes-pates-carbonara.jpg",
+        "ingredients": [
+          {"item":"Spaghetti","quantity":"300 g"},
+          {"item":"Lardons","quantity":"150 g"},
+          {"item":"Œufs","quantity":"3"},
+          {"item":"Parmesan","quantity":"50 g"}
+        ]
+      },
+      {
+        "name": "Poulet curry",
+        "categorie": "Plat chaud",
+        "image":"https://files.meilleurduchef.com/mdc/photo/recette/blanc-poulet-curry/blanc-poulet-curry-640.jpg",
+        "ingredients": [
+          {"item":"Poulet","quantity":"300 g"},
+          {"item":"Crème coco","quantity":"200 ml"},
+          {"item":"Curry","quantity":"2 c.à.s"},
+          {"item":"Riz","quantity":"200 g"}
+        ]
+      },
+      {
+        "name": "Tiramisu",
+        "categorie": "Dessert",
+        "image":"https://www.farfadet-et-cie.fr/wp-content/uploads/2017/03/mascarpone-boudoir-biscuit-tiramisu-cacao-en-poudre.jpg",
+        "ingredients": [
+          {"item":"Mascarpone","quantity":"250 g"},
+          {"item":"Œufs","quantity":"3"},
+          {"item":"Sucre","quantity":"80 g"},
+          {"item":"Biscuits cuillère","quantity":"200 g"},
+          {"item":"Café","quantity":"200 ml"}
+        ]
+      },
+      {
+        "name": "Fondant au chocolat",
+        "categorie": "Dessert",
+        "image":"https://www.biendecheznous.be/sites/default/files/styles/og_image/public/images/chocolademoelleux_lr_2.jpg?itok=Tqyl_dv0",
+        "ingredients": [
+          {"item":"Chocolat noir","quantity":"200 g"},
+          {"item":"Beurre","quantity":"100 g"},
+          {"item":"Œufs","quantity":"3"},
+          {"item":"Sucre","quantity":"100 g"},
+          {"item":"Farine","quantity":"50 g"}
+        ]
+      },
+      {
+        "name": "Soupe à l’oignon",
+        "categorie": "Entrée",
+        "image":"https://cache.cosmopolitan.fr/data/photo/w1200_h630_ci/1pg/recette-soupe-oignon.jpg",
+        "ingredients": [
+          {"item":"Oignons","quantity":"500 g"},
+          {"item":"Bouillon de bœuf","quantity":"1 L"},
+          {"item":"Beurre","quantity":"50 g"},
+          {"item":"Fromage râpé","quantity":"100 g"},
+          {"item":"Pain","quantity":"8 tranches"}
+        ]
+      },
+      {
+        "name": "Taboulé libanais",
+        "categorie": "Entrée",
+        "image":"https://laboitedechocolats.fr/wp-content/uploads/2025/07/Taboule-libanais-minute-fraicheur-et-legerete-garanties.jpg",
+        "ingredients": [
+          {"item":"Boulgour","quantity":"150 g"},
+          {"item":"Tomates","quantity":"4 moyennes"},
+          {"item":"Persil frais","quantity":"1 bouquet"},
+          {"item":"Menthe","quantity":"1/2 bouquet"},
+          {"item":"Citron","quantity":"1"}
+        ]
+      },
+      {
+        "name": "Lasagnes bolognaise",
+        "categorie": "Plat chaud",
+        "image":"https://www.italiaimport73.com/images/recettes/lasagne-bolognaise-min.png",
+        "ingredients": [
+          {"item":"Pâtes à lasagne","quantity":"250 g"},
+          {"item":"Bœuf haché","quantity":"400 g"},
+          {"item":"Tomates concassées","quantity":"400 g"},
+          {"item":"Béchamel","quantity":"300 ml"},
+          {"item":"Fromage râpé","quantity":"100 g"}
+        ]
+      },
+      {
+        "name": "Chili con carne",
+        "categorie": "Plat chaud",
+        "image":"https://assets.afcdn.com/recipe/20211222/126214_w1024h768c1cx1124cy721cxt0cyt0cxb2119cyb1415.webp",
+        "ingredients": [
+          {"item":"Bœuf haché","quantity":"400 g"},
+          {"item":"Haricots rouges","quantity":"400 g"},
+          {"item":"Tomates concassées","quantity":"400 g"},
+          {"item":"Oignons","quantity":"2"},
+          {"item":"Épices chili","quantity":"2 c.à.s"}
+        ]
+      },
+      {
+        "name": "Crêpes sucrées",
+        "categorie": "Dessert",
+        "image":"https://img.cuisineaz.com/660x495/2023/04/04/i192186-crepe-a-la-biere.jpg",
+        "ingredients": [
+          {"item":"Farine","quantity":"250 g"},
+          {"item":"Lait","quantity":"500 ml"},
+          {"item":"Œufs","quantity":"3"},
+          {"item":"Sucre","quantity":"50 g"},
+          {"item":"Beurre fondu","quantity":"50 g"}
+        ]
+      },
+      {
+        "name": "Mousse au chocolat",
+        "categorie": "Dessert",
+        "image":"https://sucre-saintlouis.com/wp-content/uploads/2021/06/mousse-au-chocolat-min-scaled.jpg",
+        "ingredients": [
+          {"item":"Chocolat noir","quantity":"200 g"},
+          {"item":"Œufs","quantity":"4"},
+          {"item":"Sucre","quantity":"50 g"},
+          {"item":"Crème liquide","quantity":"100 ml"}
+        ]
+      },
+      {
+        "name": "Salade Caprese",
+        "categorie": "Entrée",
+        "image":"https://mon-assiette-gourmande.com/wp-content/uploads/2020/08/Salade_tomates_couleur_burrata-Maud-J.-Mon-Assiette-Gourmande3.jpg",
+        "ingredients": [
+          {"item": "Tomates", "quantity": "300 g", "portions": 4},
+          {"item": "Mozzarella", "quantity": "250 g", "portions": 4},
+          {"item": "Basilic frais", "quantity": "10 feuilles", "portions": 4},
+          {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+          {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+        ]
+      },
+      {
+        "name": "Poulet rôti au four",
+        "categorie": "Plat chaud",
+        "image":"https://www.1001recettes.net/wp-content/uploads/2024/11/1731750070_recette-facile-de-poulet-roti-aux-epices-au-four-1024x585.jpg",
+        "ingredients": [
+          {"item": "Poulet entier", "quantity": "1,5 kg", "portions": 4},
+          {"item": "Pommes de terre", "quantity": "500 g", "portions": 4},
+          {"item": "Carottes", "quantity": "300 g", "portions": 4},
+          {"item": "Huile d'olive", "quantity": "3 c. à soupe", "portions": 4},
+          {"item": "Herbes de Provence", "quantity": "2 c. à café", "portions": 4},
+          {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+        ]
+      },
+      {
+        "name": "Paella valenciana",
+        "categorie": "Plat chaud",
+        "image":"https://doeatbetterexperience.com/wp-content/uploads/2024/05/Paella-Valenciana-scaled.jpg",
+        "ingredients": [
+          {"item": "Riz rond", "quantity": "400 g", "portions": 4},
+          {"item": "Poulet en morceaux", "quantity": "300 g", "portions": 4},
+          {"item": "Crevettes", "quantity": "200 g", "portions": 4},
+          {"item": "Moules", "quantity": "200 g", "portions": 4},
+          {"item": "Poivrons", "quantity": "2 moyens (250 g)", "portions": 4},
+          {"item": "Tomates concassées", "quantity": "200 g", "portions": 4},
+          {"item": "Safran", "quantity": "1 pincée", "portions": 4}
+        ]
+      },
+      {
+        "name": "Bœuf bourguignon",
+        "categorie": "Plat chaud",
+        "image":"https://www.les-castels.com/fileadmin/_processed_/d/d/csm_istock-584228482_d66e737d13.jpg",
+        "ingredients": [
+          {"item": "Bœuf à braiser", "quantity": "800 g", "portions": 4},
+          {"item": "Vin rouge", "quantity": "500 ml", "portions": 4},
+          {"item": "Carottes", "quantity": "300 g", "portions": 4},
+          {"item": "Oignons", "quantity": "2 moyens (200 g)", "portions": 4},
+          {"item": "Champignons de Paris", "quantity": "200 g", "portions": 4},
+          {"item": "Lardons fumés", "quantity": "150 g", "portions": 4},
+          {"item": "Ail", "quantity": "2 gousses", "portions": 4}
+        ]
+      },
+      {
+        "name": "Couscous royal",
+        "categorie": "Plat chaud",
+        "image":"https://cuisine.nessma.tv/uploads/7/2020-04/087a6b3d6ca9c3a5afe5f78b7008c76e.png",
+        "ingredients": [
+          {"item": "Semoule de couscous", "quantity": "400 g", "portions": 4},
+          {"item": "Agneau", "quantity": "400 g", "portions": 4},
+          {"item": "Merguez", "quantity": "200 g", "portions": 4},
+          {"item": "Pois chiches", "quantity": "200 g", "portions": 4},
+          {"item": "Carottes", "quantity": "200 g", "portions": 4},
+          {"item": "Courgettes", "quantity": "200 g", "portions": 4},
+          {"item": "Épices à couscous", "quantity": "2 c. à soupe", "portions": 4}
+        ]
+      },
+      {
+        "name": "Ramen au porc",
+        "categorie": "Plat chaud",
+        "image":"https://www.cookwithcampbells.ca/wp-content/uploads/sites/24/assets/recipes/medium/medium_742.jpg",
+        "ingredients": [
+          {"item": "Nouilles ramen", "quantity": "300 g", "portions": 4},
+          {"item": "Porc émincé", "quantity": "300 g", "portions": 4},
+          {"item": "Bouillon de poulet", "quantity": "1 litre", "portions": 4},
+          {"item": "Œufs", "quantity": "4", "portions": 4},
+          {"item": "Champignons shiitake", "quantity": "100 g", "portions": 4},
+          {"item": "Sauce soja", "quantity": "4 c. à soupe", "portions": 4},
+          {"item": "Ciboule", "quantity": "2 tiges", "portions": 4}
+        ]
+      },
+      {
+        "name": "Pizza Margherita",
+        "categorie": "Plat chaud",
+        "image":"https://img.fourchette-et-bikini.fr/680x357/2025/06/25/i230287-pizza-margherita-facile-et-rapide.png",
+        "ingredients": [
+          {"item": "Pâte à pizza", "quantity": "1 (250 g)", "portions": 4},
+          {"item": "Sauce tomate", "quantity": "200 g", "portions": 4},
+          {"item": "Mozzarella", "quantity": "250 g", "portions": 4},
+          {"item": "Basilic frais", "quantity": "8 feuilles", "portions": 4},
+          {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4}
+        ]
+      },
+      {
+        "name": "Biryani de poulet",
+        "categorie": "Plat chaud",
+        "image":"https://img.cuisineaz.com/1024x576/2022/06/22/i184328-shutterstock-2000023562.jpeg",
+        "ingredients": [
+          {"item": "Riz basmati", "quantity": "400 g", "portions": 4},
+          {"item": "Poulet en morceaux", "quantity": "500 g", "portions": 4},
+          {"item": "Yaourt nature", "quantity": "150 g", "portions": 4},
+          {"item": "Oignons", "quantity": "2 (200 g)", "portions": 4},
+          {"item": "Épices biryani", "quantity": "2 c. à soupe", "portions": 4},
+          {"item": "Coriandre fraîche", "quantity": "Quelques feuilles", "portions": 4}
+        ]
+      },
+      {
+        "name": "Salade de betteraves et feta",
+        "categorie": "Entrée",
+        "image":"https://i.pinimg.com/736x/53/a0/c3/53a0c372c5d91d9ba9434dca8e76f567.jpg",
+        "ingredients": [
+          {"item": "Betteraves cuites", "quantity": "300 g", "portions": 4},
+          {"item": "Fromage feta", "quantity": "150 g", "portions": 4},
+          {"item": "Noix", "quantity": "50 g", "portions": 4},
+          {"item": "Roquette", "quantity": "100 g", "portions": 4},
+          {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+          {"item": "Vinaigre balsamique", "quantity": "1 c. à soupe", "portions": 4}
+        ]
+      },
+      {
+        "name": "Velouté de champignons",
+        "categorie": "Entrée",
+        "image":"https://magazine.hortus-focus.fr/wp-content/uploads/sites/2/2020/09/Veloute-Chataignes-Champignons-ALLEKO-iStock-1043135102.jpg",
+        "ingredients": [
+          {"item": "Champignons de Paris", "quantity": "400 g", "portions": 4},
+          {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+          {"item": "Bouillon de légumes", "quantity": "750 ml", "portions": 4},
+          {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+          {"item": "Beurre", "quantity": "20 g", "portions": 4},
+          {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+        ]
+      },
+      {
+        "name": "Cheesecake au citron",
+        "categorie": "Dessert",
+        "image":"https://www.giallozafferano.fr/images/9-941/Cheesecake-au-citron_1200x800.jpg",
+        "ingredients": [
+          {"item": "Biscuits digestifs", "quantity": "200 g", "portions": 4},
+          {"item": "Beurre fondu", "quantity": "80 g", "portions": 4},
+          {"item": "Fromage frais", "quantity": "400 g", "portions": 4},
+          {"item": "Sucre", "quantity": "100 g", "portions": 4},
+          {"item": "Citron (jus et zeste)", "quantity": "2", "portions": 4},
+          {"item": "Œufs", "quantity": "3", "portions": 4}
+        ]
+      },
+      {
+        "name": "Clafoutis aux cerises",
+        "categorie": "Dessert",
+        "image":"https://offloadmedia.feverup.com/parissecret.com/wp-content/uploads/2024/05/16234158/1-1024x576.jpg",
+        "ingredients": [
+          {"item": "Cerises fraîches", "quantity": "400 g", "portions": 4},
+          {"item": "Œufs", "quantity": "3", "portions": 4},
+          {"item": "Farine", "quantity": "100 g", "portions": 4},
+          {"item": "Sucre", "quantity": "80 g", "portions": 4},
+          {"item": "Lait", "quantity": "250 ml", "portions": 4},
+          {"item": "Beurre", "quantity": "30 g", "portions": 4}
+        ]
+      },
+      {
+        "name": "Tarte Tatin",
+        "categorie": "Dessert",
+        "image":"https://sucredorgeetpaindepices.fr/wp-content/uploads/2017/09/43-tarte-pomme-tatin-kitchenaid-tranche-facile-rapide-dulcey-lamagnere-sucredorgeetpaindepices.fr-11.jpg",
+        "ingredients": [
+          {"item": "Pommes", "quantity": "600 g", "portions": 4},
+          {"item": "Pâte brisée", "quantity": "1 rouleau (250 g)", "portions": 4},
+          {"item": "Sucre", "quantity": "100 g", "portions": 4},
+          {"item": "Beurre", "quantity": "50 g", "portions": 4}
+        ]
+      },
+      {
+          "name": "Poulet basquaise",
+          "categorie": "Plat chaud",
+          "image":"https://www.1001recettes.net/wp-content/uploads/2024/10/1727912280_poulet-basquaise-recette-facile-et-traditionnelle.jpg",
+          "ingredients": [
+            {"item": "Poulet en morceaux", "quantity": "600 g", "portions": 4},
+            {"item": "Poivrons rouges et verts", "quantity": "400 g", "portions": 4},
+            {"item": "Tomates concassées", "quantity": "300 g", "portions": 4},
+            {"item": "Oignons", "quantity": "2 (200 g)", "portions": 4},
+            {"item": "Vin blanc sec", "quantity": "100 ml", "portions": 4},
+            {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+          ]
+        },
+        {
+          "name": "Risotto aux champignons",
+          "categorie": "Plat chaud",
+          "image":"https://www.bienmanger.com/tinyMceData/images/contents/761/content_lg.jpg",
+          "ingredients": [
+            {"item": "Riz arborio", "quantity": "300 g", "portions": 4},
+            {"item": "Champignons de Paris", "quantity": "250 g", "portions": 4},
+            {"item": "Bouillon de légumes", "quantity": "750 ml", "portions": 4},
+            {"item": "Vin blanc", "quantity": "100 ml", "portions": 4},
+            {"item": "Parmesan râpé", "quantity": "50 g", "portions": 4},
+            {"item": "Beurre", "quantity": "30 g", "portions": 4}
+          ]
+        },
+        {
+          "name": "Côtes de porc à la moutarde",
+          "categorie": "Plat chaud",
+          "image":"https://cdn.recipes.lidl/images/_Aliases/fr-FR/recipe_detail_984x657/Cotes-de-porc-a-la-moutarde-et-salade-de-pommes-de-terre-epicees.jpg",
+          "ingredients": [
+            {"item": "Côtes de porc", "quantity": "4 (600 g)", "portions": 4},
+            {"item": "Moutarde de Dijon", "quantity": "2 c. à soupe", "portions": 4},
+            {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+            {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+            {"item": "Huile végétale", "quantity": "1 c. à soupe", "portions": 4}
+          ]
+        },
+        {
+          "name": "Poisson en papillote",
+          "categorie": "Plat chaud",
+          "image":"https://cro-cuisine.fr/wp-content/uploads/2018/12/DSC_0178.jpg",
+          "ingredients": [
+            {"item": "Filets de poisson blanc", "quantity": "600 g", "portions": 4},
+            {"item": "Courgettes", "quantity": "200 g", "portions": 4},
+            {"item": "Carottes", "quantity": "200 g", "portions": 4},
+            {"item": "Citron", "quantity": "1", "portions": 4},
+            {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+            {"item": "Herbes de Provence", "quantity": "1 c. à café", "portions": 4}
+          ]
+        },
+        {
+          "name": "Gnocchis à la crème et au parmesan",
+          "categorie": "Plat chaud",
+          "image":"https://www.elle-et-vire.com/uploads/cache/1920x1200/uploads/recip/recipe/349/5e72242a37fc9_istock-503756164.jpg",
+          "ingredients": [
+            {"item": "Gnocchis frais", "quantity": "500 g", "portions": 4},
+            {"item": "Crème fraîche", "quantity": "200 ml", "portions": 4},
+            {"item": "Parmesan râpé", "quantity": "80 g", "portions": 4},
+            {"item": "Beurre", "quantity": "20 g", "portions": 4},
+            {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+          ]
+        },
+        {
+          "name": "Magret de canard aux pommes",
+          "categorie": "Plat chaud",
+          "image":"https://maxi.cdnartwhere.eu/wp-content/uploads/recipe/2017-09/magret-aux-pommes-et-miel-1280x720-963x542-c-default.jpg?ck=37a6259cc0c1dae299a7866489dff0bd",
+          "ingredients": [
+            {"item": "Magrets de canard", "quantity": "2 (500 g)", "portions": 4},
+            {"item": "Pommes", "quantity": "3 (400 g)", "portions": 4},
+            {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+            {"item": "Beurre", "quantity": "20 g", "portions": 4},
+            {"item": "Vinaigre balsamique", "quantity": "1 c. à soupe", "portions": 4}
+          ]
+        },
+        {
+          "name": "Carpaccio de bœuf",
+          "categorie": "Entrée",
+          "image":"https://media.ccmbg.com/tc/6908673697/233773",
+          "ingredients": [
+            {"item": "Bœuf cru tranché fin", "quantity": "300 g", "portions": 4},
+            {"item": "Parmesan en copeaux", "quantity": "40 g", "portions": 4},
+            {"item": "Roquette", "quantity": "100 g", "portions": 4},
+            {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+            {"item": "Jus de citron", "quantity": "1 c. à soupe", "portions": 4}
+          ]
+        },
+        {
+          "name": "Œufs mimosa",
+          "categorie": "Entrée",
+          "image":"https://cache.marieclaire.fr/data/photo/w1200_h630_c17/5y/recettes-oeufs-mimosa.jpg",
+          "ingredients": [
+            {"item": "Œufs", "quantity": "6", "portions": 4},
+            {"item": "Mayonnaise", "quantity": "4 c. à soupe", "portions": 4},
+            {"item": "Moutarde", "quantity": "1 c. à café", "portions": 4},
+            {"item": "Paprika", "quantity": "1 pincée", "portions": 4},
+            {"item": "Ciboulette", "quantity": "Quelques brins", "portions": 4}
+          ]
+        },
+        {
+          "name": "Profiteroles au chocolat",
+          "categorie": "Dessert",
+          "image":"https://img.cuisineaz.com/1024x576/2019/01/11/i145542-profiteroles-au-chocolat.jpeg",
+          "ingredients": [
+            {"item": "Choux pâtissiers", "quantity": "12", "portions": 4},
+            {"item": "Glace vanille", "quantity": "200 g", "portions": 4},
+            {"item": "Chocolat noir", "quantity": "150 g", "portions": 4},
+            {"item": "Crème liquide", "quantity": "100 ml", "portions": 4}
+          ]
+        },
+        {
+          "name": "Gâteau aux pommes",
+          "categorie": "Dessert",
+          "image":"https://www.royalchill.com/wp-content/uploads/2014/02/gateau_invisible_pommes.jpg",
+          "ingredients": [
+            {"item": "Pommes", "quantity": "400 g", "portions": 4},
+            {"item": "Farine", "quantity": "200 g", "portions": 4},
+            {"item": "Sucre", "quantity": "100 g", "portions": 4},
+            {"item": "Œufs", "quantity": "3", "portions": 4},
+            {"item": "Beurre fondu", "quantity": "100 g", "portions": 4},
+            {"item": "Levure chimique", "quantity": "1 sachet", "portions": 4}
+          ]
+        },
+        {
+           "name": "Blanquette de veau",
+           "categorie": "Plat chaud",
+           "image":"https://grainedepices.fr/wp-content/uploads/2024/12/1734053352-blanquette-de-veau-a-lancienne-recette-de-grand-maman-1024x585.jpg",
+           "ingredients": [
+              {"item": "Veau en morceaux", "quantity": "800 g", "portions": 4},
+              {"item": "Carottes", "quantity": "300 g", "portions": 4},
+              {"item": "Poireaux", "quantity": "200 g", "portions": 4},
+              {"item": "Champignons de Paris", "quantity": "200 g", "portions": 4},
+              {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+              {"item": "Bouillon de volaille", "quantity": "500 ml", "portions": 4}
+            ]
+          },
+          {
+            "name": "Cabillaud à la provençale",
+            "categorie": "Plat chaud",
+            "image":"https://mccormick.widen.net/content/fenk0amg8o/original/paves_de_cabillaud_a_la_sauce_provencale_2000x1125.jpg",
+            "ingredients": [
+              {"item": "Filets de cabillaud", "quantity": "600 g", "portions": 4},
+              {"item": "Tomates concassées", "quantity": "400 g", "portions": 4},
+              {"item": "Oignons", "quantity": "1 moyen (100 g)", "portions": 4},
+              {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+              {"item": "Olives noires", "quantity": "80 g", "portions": 4},
+              {"item": "Herbes de Provence", "quantity": "1 c. à café", "portions": 4}
+            ]
+          },
+          {
+            "name": "Boulettes de viande à la tomate",
+            "categorie": "Plat chaud",
+            "image":"https://naitreetgrandir.com/documentsng/images/imagesfb/boulettes-a-la-sauce-tomate.jpg",
+            "ingredients": [
+              {"item": "Viande hachée de bœuf", "quantity": "400 g", "portions": 4},
+              {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+              {"item": "Ail", "quantity": "1 gousse", "portions": 4},
+              {"item": "Tomates concassées", "quantity": "400 g", "portions": 4},
+              {"item": "Persil frais", "quantity": "Quelques brins", "portions": 4},
+              {"item": "Chapelure", "quantity": "50 g", "portions": 4}
+            ]
+          },
+          {
+            "name": "Gratin de courgettes",
+            "categorie": "Plat chaud",
+            "image":"https://www.apero-bordeaux.fr/wp-content/uploads/2024/03/20240304_65e5adc0c7f8d.jpg",
+            "ingredients": [
+              {"item": "Courgettes", "quantity": "600 g", "portions": 4},
+              {"item": "Crème fraîche", "quantity": "200 ml", "portions": 4},
+              {"item": "Fromage râpé", "quantity": "100 g", "portions": 4},
+              {"item": "Oeufs", "quantity": "2", "portions": 4},
+              {"item": "Beurre", "quantity": "20 g", "portions": 4}
+            ]
+          },
+          {
+            "name": "Poulet teriyaki",
+            "categorie": "Plat chaud",
+            "image":"https://www.auxdelicesdupalais.net/wp-content/uploads/2022/04/poulet-teriyaki-2.jpg",
+            "ingredients": [
+              {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+              {"item": "Sauce soja", "quantity": "80 ml", "portions": 4},
+              {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+              {"item": "Gingembre frais", "quantity": "1 c. à café", "portions": 4},
+              {"item": "Ail", "quantity": "1 gousse", "portions": 4},
+              {"item": "Graines de sésame", "quantity": "1 c. à soupe", "portions": 4}
+            ]
+          },
+          {
+            "name": "Cannellonis ricotta épinards",
+            "categorie": "Plat chaud",
+            "image":"https://www.feuilledechoux.fr/wp-content/uploads/2013/09/cannelloni-ricotta-epinard-recette.jpg",
+            "ingredients": [
+              {"item": "Cannellonis", "quantity": "200 g", "portions": 4},
+              {"item": "Ricotta", "quantity": "250 g", "portions": 4},
+              {"item": "Épinards frais", "quantity": "300 g", "portions": 4},
+              {"item": "Tomates concassées", "quantity": "400 g", "portions": 4},
+              {"item": "Fromage râpé", "quantity": "100 g", "portions": 4},
+              {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+            ]
+          },
+          {
+            "name": "Salade de quinoa",
+            "categorie": "Entrée",
+            "image":"https://amoseeds.com/cdn/shop/articles/salade_quinoa_orange_avocat_superfruits_graines_lin_courge_-_Amoseeds_specialiste_des_super_aliments_Bio_0ac08ae5-c24a-44ca-b211-ad14ed370063.webp?v=1748356765",
+            "ingredients": [
+              {"item": "Quinoa", "quantity": "200 g", "portions": 4},
+              {"item": "Concombre", "quantity": "150 g", "portions": 4},
+              {"item": "Tomates cerises", "quantity": "150 g", "portions": 4},
+              {"item": "Feta", "quantity": "100 g", "portions": 4},
+              {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+              {"item": "Jus de citron", "quantity": "1 c. à soupe", "portions": 4}
+            ]
+          },
+          {
+            "name": "Soupe de carottes au gingembre",
+            "categorie": "Entrée",
+            "image":"https://recipecontent.fooby.ch/15669_3-2_1920-1280.jpg",
+            "ingredients": [
+              {"item": "Carottes", "quantity": "500 g", "portions": 4},
+              {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+              {"item": "Gingembre frais", "quantity": "1 c. à café", "portions": 4},
+              {"item": "Bouillon de légumes", "quantity": "750 ml", "portions": 4},
+              {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4}
+            ]
+          },
+          {
+            "name": "Île flottante",
+            "categorie": "Dessert",
+            "image":"https://i.notretemps.com/1200x0/smart/2024/05/22/ile-flottante.jpeg",
+            "ingredients": [
+              {"item": "Lait", "quantity": "500 ml", "portions": 4},
+              {"item": "Œufs", "quantity": "4", "portions": 4},
+              {"item": "Sucre", "quantity": "100 g", "portions": 4},
+              {"item": "Vanille", "quantity": "1 gousse", "portions": 4},
+              {"item": "Caramel liquide", "quantity": "50 g", "portions": 4}
+            ]
+          },
+          {
+            "name": "Madeleines",
+            "categorie": "Dessert",
+            "image":"https://i0.wp.com/labonnevague.com/wp-content/uploads/2023/07/AdobeStock_162749363-1-scaled-1.jpeg?fit=800%2C534&ssl=1",
+            "ingredients": [
+              {"item": "Farine", "quantity": "200 g", "portions": 4},
+              {"item": "Sucre", "quantity": "100 g", "portions": 4},
+              {"item": "Œufs", "quantity": "3", "portions": 4},
+              {"item": "Beurre fondu", "quantity": "100 g", "portions": 4},
+              {"item": "Levure chimique", "quantity": "1 sachet", "portions": 4},
+              {"item": "Zeste de citron", "quantity": "1", "portions": 4}
+            ]
+          },
+          {
+             "name": "Gratin de brocolis au fromage",
+              "categorie": "Plat chaud",
+              "image":"https://recette.supertoinette.com/new/2022-10/gratin-brocoli-gratine-camembert-xdnd-1200.webp",
+              "ingredients": [
+                {"item": "Brocolis", "quantity": "500 g", "portions": 4},
+                {"item": "Crème fraîche", "quantity": "200 ml", "portions": 4},
+                {"item": "Fromage râpé", "quantity": "120 g", "portions": 4},
+                {"item": "Beurre", "quantity": "20 g", "portions": 4},
+                {"item": "Farine", "quantity": "20 g", "portions": 4},
+                {"item": "Lait", "quantity": "250 ml", "portions": 4}
+              ]
+            },
+            {
+              "name": "Côte de bœuf grillée",
+              "categorie": "Plat chaud",
+              "image":"https://assets.biggreenegg.eu/app/uploads/2018/03/29170315/topimage-steak-cote-de-boeuf-bbqclassics-2018m04-800x500.jpg",
+              "ingredients": [
+                {"item": "Côte de bœuf", "quantity": "1,2 kg", "portions": 4},
+                {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                {"item": "Thym frais", "quantity": "2 branches", "portions": 4},
+                {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+              ]
+            },
+            {
+              "name": "Poulet à la bière",
+              "categorie": "Plat chaud",
+              "image":"https://iod.keplrstatic.com/api/ar_1.25,g_north,c_fill/ar_1.5,w_800,q_70,c_fill,f_auto,dpr_auto/mon_marche/20230517PouletBiere.jpg",
+              "ingredients": [
+                {"item": "Poulet découpé", "quantity": "800 g", "portions": 4},
+                {"item": "Bière blonde", "quantity": "250 ml", "portions": 4},
+                {"item": "Oignons", "quantity": "2 moyens (200 g)", "portions": 4},
+                {"item": "Moutarde", "quantity": "2 c. à soupe", "portions": 4},
+                {"item": "Huile végétale", "quantity": "2 c. à soupe", "portions": 4}
+              ]
+            },
+            {
+              "name": "Filet mignon à la moutarde",
+              "categorie": "Plat chaud",
+              "image":"https://www.unileverfoodsolutions.ca/dam/global-ufs/mcos/NAM/calcmenu/recipes/CA-recipes/red-meats-&-red-meat-dishes/filet-mignon-sauce-à-lail-et-au-romarin/main-header.jpg",
+              "ingredients": [
+                {"item": "Filet mignon de porc", "quantity": "600 g", "portions": 4},
+                {"item": "Moutarde de Dijon", "quantity": "2 c. à soupe", "portions": 4},
+                {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+                {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                {"item": "Beurre", "quantity": "20 g", "portions": 4}
+              ]
+            },
+            {
+              "name": "Poivrons farcis au riz",
+              "categorie": "Plat chaud",
+              "image":"https://www.primevere.com/voy_content/uploads/2023/02/poivrons_farcis-1.jpg",
+              "ingredients": [
+                {"item": "Poivrons", "quantity": "4 gros (500 g)", "portions": 4},
+                {"item": "Riz cuit", "quantity": "200 g", "portions": 4},
+                {"item": "Tomates concassées", "quantity": "200 g", "portions": 4},
+                {"item": "Fromage râpé", "quantity": "80 g", "portions": 4},
+                {"item": "Herbes aromatiques", "quantity": "1 c. à soupe", "portions": 4}
+              ]
+            },
+            {
+              "name": "Agneau rôti aux herbes",
+              "categorie": "Plat chaud",
+              "image":"https://legardemangerdusud.com/wp-content/uploads/2024/06/1717284118_gigot-dagneau-roti-aux-herbes-de-provence-pour-des-dimanches-conviviaux-1024x701.jpg",
+              "ingredients": [
+                {"item": "Gigot d'agneau", "quantity": "1,2 kg", "portions": 4},
+                {"item": "Ail", "quantity": "4 gousses", "portions": 4},
+                {"item": "Romarin frais", "quantity": "2 branches", "portions": 4},
+                {"item": "Huile d'olive", "quantity": "3 c. à soupe", "portions": 4},
+                {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+              ]
+            },
+            {
+              "name": "Salade de melon et jambon cru",
+              "categorie": "Entrée",
+              "image":"https://cuisine-addict.com/wp-content/uploads/2015/08/salade-melon-figue-jambon.jpg",
+              "ingredients": [
+                {"item": "Melon", "quantity": "1 gros (600 g)", "portions": 4},
+                {"item": "Jambon cru", "quantity": "100 g", "portions": 4},
+                {"item": "Mozzarella", "quantity": "100 g", "portions": 4},
+                {"item": "Basilic frais", "quantity": "Quelques feuilles", "portions": 4},
+                {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4}
+              ]
+            },
+            {
+              "name": "Soupe de poireaux et pommes de terre",
+              "categorie": "Entrée",
+              "image":"https://www.rustica.fr/images/soupe-poireaux-pomme-terre-l790-h0.jpg.webp",
+              "ingredients": [
+                {"item": "Poireaux", "quantity": "400 g", "portions": 4},
+                {"item": "Pommes de terre", "quantity": "300 g", "portions": 4},
+                {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                {"item": "Bouillon de légumes", "quantity": "750 ml", "portions": 4},
+                {"item": "Beurre", "quantity": "20 g", "portions": 4}
+              ]
+            },
+            {
+              "name": "Tarte au citron meringuée",
+              "categorie": "Dessert",
+              "image":"https://empreintesucree.fr/wp-content/uploads/2020/02/1-tarte-citron-meringue-patisserie-empreinte-sucree.jpg",
+              "ingredients": [
+                {"item": "Pâte sablée", "quantity": "1 rouleau (250 g)", "portions": 4},
+                {"item": "Citrons", "quantity": "3", "portions": 4},
+                {"item": "Œufs", "quantity": "4", "portions": 4},
+                {"item": "Sucre", "quantity": "150 g", "portions": 4},
+                {"item": "Beurre", "quantity": "60 g", "portions": 4}
+              ]
+            },
+            {
+              "name": "Poires Belle-Hélène",
+              "categorie": "Dessert",
+              "image":"https://cache.magicmaman.com/data/photo/w1200_h630_c1/6z/gettyimages-1494778565.jpg",
+              "ingredients": [
+                {"item": "Poires", "quantity": "4 (600 g)", "portions": 4},
+                {"item": "Glace vanille", "quantity": "200 g", "portions": 4},
+                {"item": "Chocolat noir", "quantity": "150 g", "portions": 4},
+                {"item": "Amandes effilées", "quantity": "30 g", "portions": 4}
+              ]
+            },
+            {
+                "name": "Poulet aux champignons et vin blanc",
+                "categorie": "Plat chaud",
+                "image":"https://img.cuisineaz.com/660x495/2024/10/13/i200746-poulet-aux-champignons-facile.jpg",
+                "ingredients": [
+                  {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                  {"item": "Champignons de Paris", "quantity": "250 g", "portions": 4},
+                  {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                  {"item": "Vin blanc", "quantity": "150 ml", "portions": 4},
+                  {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                  {"item": "Beurre", "quantity": "20 g", "portions": 4}
+                ]
+              },
+              {
+                "name": "Filet de dorade au four",
+                "categorie": "Plat chaud",
+                "image":"https://adc-dev-images-recipes.s3.eu-west-1.amazonaws.com/rep_lv_17827_coeur_daurade_royale_julienne_courgette_crumble_parmesan2.jpg",
+                "ingredients": [
+                  {"item": "Filets de dorade", "quantity": "600 g", "portions": 4},
+                  {"item": "Citron", "quantity": "1", "portions": 4},
+                  {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                  {"item": "Herbes fraîches", "quantity": "1 c. à soupe", "portions": 4},
+                  {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+                ]
+              },
+              {
+                "name": "Ragoût de légumes d'hiver",
+                "categorie": "Plat chaud",
+                "image":"https://laboiteagrains.com/cdn/shop/articles/ragout-de-legumes-reconfortant_50b26c3d-4ec1-4692-afd5-5489de4889f7.jpg?v=1738178157",
+                "ingredients": [
+                  {"item": "Carottes", "quantity": "200 g", "portions": 4},
+                  {"item": "Navets", "quantity": "200 g", "portions": 4},
+                  {"item": "Pommes de terre", "quantity": "300 g", "portions": 4},
+                  {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                  {"item": "Bouillon de légumes", "quantity": "500 ml", "portions": 4},
+                  {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                ]
+              },
+              {
+                "name": "Poulet au citron et aux herbes",
+                "categorie": "Plat chaud",
+                "image":"https://www.coeuretavc.ca/-/media/images/recipes/skillet-lemon-chicken-with-herbs-1920x1080.jpg?rev=573b7ce75c5b48d095ea0f69968802c9",
+                "ingredients": [
+                  {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                  {"item": "Citron", "quantity": "2", "portions": 4},
+                  {"item": "Thym frais", "quantity": "2 branches", "portions": 4},
+                  {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                  {"item": "Ail", "quantity": "2 gousses", "portions": 4}
+                ]
+              },
+              {
+                "name": "Pâtes aux légumes rôtis",
+                "categorie": "Plat chaud",
+                "image":"https://img.hellofresh.com/f_auto,fl_lossy,h_640,q_auto,w_1200/hellofresh_s3/image/pates-aux-legumes-rotis-9195ace7.jpg",
+                "ingredients": [
+                  {"item": "Pâtes penne", "quantity": "400 g", "portions": 4},
+                  {"item": "Courgettes", "quantity": "200 g", "portions": 4},
+                  {"item": "Poivrons", "quantity": "2 (250 g)", "portions": 4},
+                  {"item": "Aubergine", "quantity": "1 (200 g)", "portions": 4},
+                  {"item": "Huile d'olive", "quantity": "3 c. à soupe", "portions": 4}
+                ]
+              },
+              {
+                "name": "Gratin de patates douces",
+                "categorie": "Plat chaud",
+                "image":"https://lescommis-strapi-media.s3.eu-west-3.amazonaws.com/2378_Vegetarien_Thermomix_Grati_photo_BO_Commis_bo_175a0d1e8b.jpg",
+                "ingredients": [
+                  {"item": "Patates douces", "quantity": "600 g", "portions": 4},
+                  {"item": "Crème fraîche", "quantity": "200 ml", "portions": 4},
+                  {"item": "Fromage râpé", "quantity": "100 g", "portions": 4},
+                  {"item": "Beurre", "quantity": "20 g", "portions": 4},
+                  {"item": "Noix de muscade", "quantity": "1 pincée", "portions": 4}
+                ]
+              },
+              {
+                "name": "Salade de mâche et noix",
+                "categorie": "Entrée",
+                "image":"https://cache.marieclaire.fr/data/photo/w1000_ci/5h/salade-de-mache-au-chevre-et-aux-noix.jpg",
+                "ingredients": [
+                  {"item": "Mâche", "quantity": "150 g", "portions": 4},
+                  {"item": "Noix", "quantity": "50 g", "portions": 4},
+                  {"item": "Fromage de chèvre", "quantity": "100 g", "portions": 4},
+                  {"item": "Huile de noix", "quantity": "2 c. à soupe", "portions": 4},
+                  {"item": "Vinaigre balsamique", "quantity": "1 c. à soupe", "portions": 4}
+                ]
+              },
+              {
+                "name": "Velouté de brocolis et pomme de terre",
+                "categorie": "Entrée",
+                "image":"https://www.patate.ch/_Resources/Persistent/4a94f8ab19b59cef21c4a0e88c8d1a3e448926c3/Kartoffel-Broccoli-Suppe-2560x1707.jpg",
+                "ingredients": [
+                  {"item": "Brocolis", "quantity": "400 g", "portions": 4},
+                  {"item": "Pommes de terre", "quantity": "200 g", "portions": 4},
+                  {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                  {"item": "Bouillon de légumes", "quantity": "750 ml", "portions": 4},
+                  {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4}
+                ]
+              },
+              {
+                "name": "Crème brûlée à la vanille",
+                "categorie": "Dessert",
+                "image":"https://www.nestlegoodnes.com/fr/sites/default/files/styles/1_91_1_1200px_width_metatag/public/srh_recipes/f120fbc27c201a0935af3ac0700b2e83.jpeg.png?itok=KTE3IGl4",
+                "ingredients": [
+                  {"item": "Crème liquide", "quantity": "500 ml", "portions": 4},
+                  {"item": "Sucre", "quantity": "100 g", "portions": 4},
+                  {"item": "Jaunes d'œufs", "quantity": "5", "portions": 4},
+                  {"item": "Vanille", "quantity": "1 gousse", "portions": 4},
+                  {"item": "Sucre cassonade", "quantity": "50 g", "portions": 4}
+                ]
+              },
+              {
+                "name": "Brownies au chocolat et noix",
+                "categorie": "Dessert",
+                "image":"https://www.grazia.fr/wp-content/uploads/grazia/2021/10/decouvrez-recette-ultra-regressive-diablement-gourmande-brownie-chocolat-aux-noix-pecan-caramelisees-signee-cyril-lignac.jpeg",
+                "ingredients": [
+                  {"item": "Chocolat noir", "quantity": "200 g", "portions": 4},
+                  {"item": "Beurre", "quantity": "150 g", "portions": 4},
+                  {"item": "Sucre", "quantity": "150 g", "portions": 4},
+                  {"item": "Farine", "quantity": "100 g", "portions": 4},
+                  {"item": "Œufs", "quantity": "3", "portions": 4},
+                  {"item": "Noix", "quantity": "50 g", "portions": 4}
+                ]
+              },
+              {
+                  "name": "Poulet au miel et moutarde",
+                  "categorie": "Plat chaud",
+                  "image":"https://img.cuisineaz.com/1024x576/2013/12/20/i89406-photo-de-poulet-au-miel.webp",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "600 g", "portions": 4},
+                    {"item": "Miel", "quantity": "3 c. à soupe", "portions": 4},
+                    {"item": "Moutarde de Dijon", "quantity": "2 c. à soupe", "portions": 4},
+                    {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet sauté aux noix de cajou",
+                  "categorie": "Plat chaud",
+                  "image":"https://marcwiner.com/wp-content/uploads/2024/03/Poulet-aux-amandes-en-tete.webp",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                    {"item": "Noix de cajou", "quantity": "80 g", "portions": 4},
+                    {"item": "Poivron rouge", "quantity": "1 (150 g)", "portions": 4},
+                    {"item": "Sauce soja", "quantity": "3 c. à soupe", "portions": 4},
+                    {"item": "Huile végétale", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet à l'orange",
+                  "categorie": "Plat chaud",
+                  "image":"https://images.radio-canada.ca/v1/alimentation/ingredient/16x9/poulet-orange-generique.jpg",
+                  "ingredients": [
+                    {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                    {"item": "Jus d'orange", "quantity": "200 ml", "portions": 4},
+                    {"item": "Zeste d'orange", "quantity": "1 c. à soupe", "portions": 4},
+                    {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet épicé à la mexicaine",
+                  "categorie": "Plat chaud",
+                  "image":"https://img.hellofresh.com/f_auto,fl_lossy,h_640,q_auto,w_1200/hellofresh_s3/image/HF210901_R217_W42_FR_RFR29803843-1_MB_main_low-9ee59c7e.jpg",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                    {"item": "Paprika", "quantity": "1 c. à soupe", "portions": 4},
+                    {"item": "Piment doux", "quantity": "1 c. à café", "portions": 4},
+                    {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet aux poivrons et tomates",
+                  "categorie": "Plat chaud",
+                  "image":"https://img.cuisineaz.com/660x495/2024/11/03/i201770-poulet-au-poivron.jpg",
+                  "ingredients": [
+                    {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                    {"item": "Poivrons", "quantity": "2 (300 g)", "portions": 4},
+                    {"item": "Tomates concassées", "quantity": "400 g", "portions": 4},
+                    {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet à la provençale",
+                  "categorie": "Plat chaud",
+                  "image":"https://www.pouletdugers.com/files/poulet_du_gers/img/blog/2021/2108/poulet-cocotte-provencale.PNG",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                    {"item": "Tomates", "quantity": "3 (300 g)", "portions": 4},
+                    {"item": "Olives noires", "quantity": "50 g", "portions": 4},
+                    {"item": "Herbes de Provence", "quantity": "1 c. à soupe", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet rôti au paprika et ail",
+                  "categorie": "Plat chaud",
+                  "image":"https://mccormick.widen.net/content/i4ivcuzb7t/original/poulet_grille_au_paprika_2000x1125.jpg",
+                  "ingredients": [
+                    {"item": "Poulet entier", "quantity": "1,2 kg", "portions": 4},
+                    {"item": "Paprika", "quantity": "2 c. à soupe", "portions": 4},
+                    {"item": "Ail", "quantity": "4 gousses", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "3 c. à soupe", "portions": 4},
+                    {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet au yaourt et épices indiennes",
+                  "categorie": "Plat chaud",
+                  "image":"https://tttmagazine.com/wp-content/uploads/2025/06/1748945240-brochettes-de-poulet-marine-au-yaourt-et-epices-indiennes-pretes-en-20-min-pour-un-barbecue-savoureux-640x366.jpg",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                    {"item": "Yaourt nature", "quantity": "150 g", "portions": 4},
+                    {"item": "Curcuma", "quantity": "1 c. à café", "portions": 4},
+                    {"item": "Cumin moulu", "quantity": "1 c. à café", "portions": 4},
+                    {"item": "Paprika", "quantity": "1 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet aux champignons et crème",
+                  "categorie": "Plat chaud",
+                  "image":"https://recettehealthy.com/wp-content/uploads/2019/11/poulet-creme-champignon.jpg",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                    {"item": "Champignons de Paris", "quantity": "250 g", "portions": 4},
+                    {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+                    {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                    {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                  "name": "Poulet sauté au sésame",
+                  "categorie": "Plat chaud",
+                  "image":"https://larecette.net/wp-content/uploads/2019/10/iStock-1130549566-1200x900.jpg",
+                  "ingredients": [
+                    {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                    {"item": "Graines de sésame", "quantity": "2 c. à soupe", "portions": 4},
+                    {"item": "Sauce soja", "quantity": "3 c. à soupe", "portions": 4},
+                    {"item": "Oignon vert", "quantity": "2 tiges", "portions": 4},
+                    {"item": "Huile végétale", "quantity": "2 c. à soupe", "portions": 4}
+                  ]
+                },
+                {
+                    "name": "Poulet aux noix et sauce soja",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.femmeactuelle.fr/imgre/fit/~1~fac~2025~01~30~1e59463d-45bf-4519-a03a-a7675def30de.jpeg/1200x675/focusPoint/1474%2C669/poulet-croustillant-a-la-sauce-soja-et-miel-la-recette-tres-facile-qui-deviendra-rapidement-un-classique-a-la-maison.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Noix", "quantity": "80 g", "portions": 4},
+                      {"item": "Sauce soja", "quantity": "3 c. à soupe", "portions": 4},
+                      {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Huile de sésame", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet aux poivrons et ananas",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.kikkoman.fr/fileadmin/_processed_/1/5/csm_1398-recipe-page-fried-chicken-with-pineapple-and-chilli_Desktop_9de6c3a1db.webp",
+                    "ingredients": [
+                      {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                      {"item": "Poivrons rouges", "quantity": "2 (300 g)", "portions": 4},
+                      {"item": "Ananas frais", "quantity": "200 g", "portions": 4},
+                      {"item": "Sauce soja", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet à l’estragon",
+                    "categorie": "Plat chaud",
+                    "image":"https://assets.afcdn.com/recipe/20230713/144158_w1024h576c1cx960cy540cxt0cyt0cxb1920cyb1080.webp",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+                      {"item": "Estragon frais", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Beurre", "quantity": "20 g", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet sauté à l’asiatique",
+                    "categorie": "Plat chaud",
+                    "image":"https://img.hellofresh.com/hellofresh_s3/image/5cbece8bc445fa1b45620954-29e2c230.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Sauce soja", "quantity": "3 c. à soupe", "portions": 4},
+                      {"item": "Gingembre frais râpé", "quantity": "1 c. à café", "portions": 4},
+                      {"item": "Oignon vert", "quantity": "2 tiges", "portions": 4},
+                      {"item": "Huile de sésame", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet au lait de coco et curry doux",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.bienmanger.com/tinyMceData/images/contents/648/content_lg.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Lait de coco", "quantity": "200 ml", "portions": 4},
+                      {"item": "Curry doux", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet rôti au thym et citron",
+                    "categorie": "Plat chaud",
+                    "image":"https://recettes100faim.fr/wp-content/uploads/2021/05/recettes100faim-poulet-roti-thym-olive-citron-ail.jpg",
+                    "ingredients": [
+                      {"item": "Poulet entier", "quantity": "1,2 kg", "portions": 4},
+                      {"item": "Thym frais", "quantity": "2 brins", "portions": 4},
+                      {"item": "Citron", "quantity": "1", "portions": 4},
+                      {"item": "Ail", "quantity": "3 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "3 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet à la provençale et olives",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.readyseteat.ca/sites/g/files/qyyrlu541/files/uploadedImages/Chicken%20Provencal-Summer%20On%20the%20Deck-036_2.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Tomates", "quantity": "3 (300 g)", "portions": 4},
+                      {"item": "Olives vertes", "quantity": "50 g", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Herbes de Provence", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet croustillant au parmesan",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.cookwithcampbells.ca/wp-content/uploads/sites/24/assets/recipes/medium/medium_1050.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Parmesan râpé", "quantity": "80 g", "portions": 4},
+                      {"item": "Chapelure", "quantity": "100 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "2", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet à la provençale avec aubergines",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.maviehealthy.com/wp-content/uploads/2024/07/recette-healthy-aubergine-poulet-facile-et-rapide-1024x683.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Aubergine", "quantity": "1 (250 g)", "portions": 4},
+                      {"item": "Tomates concassées", "quantity": "300 g", "portions": 4},
+                      {"item": "Herbes de Provence", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet tikka à la mangue",
+                    "categorie": "Plat chaud",
+                    "image":"https://recette.supertoinette.com/new/2021-03/poulet-tikka-k0hl-1200.webp",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Purée de mangue", "quantity": "100 g", "portions": 4},
+                      {"item": "Yaourt nature", "quantity": "100 g", "portions": 4},
+                      {"item": "Poudre de curry", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet au vin rouge et oignons",
+                    "categorie": "Plat chaud",
+                    "image":"https://idata.over-blog.com/3/01/91/28/juin2012/poulet-sauce-vin.jpg",
+                    "ingredients": [
+                      {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                      {"item": "Vin rouge", "quantity": "200 ml", "portions": 4},
+                      {"item": "Oignons", "quantity": "2 moyens (200 g)", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet grillé au paprika et citron vert",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.lescocottesmoelleuses.fr/wp-content/uploads/2024/07/1721519451_recette-facile-aiguillettes-de-poulet-croustillantes-au-citron-vert.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Paprika", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Citron vert", "quantity": "1", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet sauté aux champignons et poireaux",
+                    "categorie": "Plat chaud",
+                    "image":"https://media.hellofresh.com/f_auto,fl_lossy,q_auto,w_1200/hellofresh_s3/image/5e578a07dbeb7b1ec91db337-a5af3f99.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Champignons de Paris", "quantity": "200 g", "portions": 4},
+                      {"item": "Poireaux", "quantity": "2 moyens (200 g)", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet grillé au romarin et ail",
+                    "categorie": "Plat chaud",
+                    "image":"https://mccormick.widen.net/content/zfynvqxlll/original/poulet_au_romarin_et_aux_pommes_de_terre_2000x1125.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Romarin frais", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet aux carottes et miel",
+                    "categorie": "Plat chaud",
+                    "image":"https://static.delhaize.be/medias/sys_master/images/h98/ha5/10939000717342.jpg?buildNumber=2d3ba562e9dc5c99c3c97b4697089a9a34bc5ad1bf11f810e9a0cc9c4c997d0e",
+                    "ingredients": [
+                      {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                      {"item": "Carottes", "quantity": "200 g", "portions": 4},
+                      {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet sauté au poivron et gingembre",
+                    "categorie": "Plat chaud",
+                    "image":"https://img.hellofresh.com/hellofresh_s3/image/HF_Y25_R290_W21_FR_PFR29804755-7_Main_F1_high-b57fb1e1.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Poivron jaune", "quantity": "1 (150 g)", "portions": 4},
+                      {"item": "Gingembre frais", "quantity": "1 c. à café", "portions": 4},
+                      {"item": "Sauce soja", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet au paprika et crème d’ail",
+                    "categorie": "Plat chaud",
+                    "image":"https://recipecontent.fooby.ch/8062_3-2_1560-1040.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Paprika doux", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4},
+                      {"item": "Ail", "quantity": "3 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet aux pruneaux et amandes",
+                    "categorie": "Plat chaud",
+                    "image":"https://im.qccdn.fr/node/recette-cuisine-tajine-de-poulet-aux-pruneaux-et-aux-amandes-81747/thumbnail_800x480px-126222.jpg",
+                    "ingredients": [
+                      {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                      {"item": "Pruneaux dénoyautés", "quantity": "150 g", "portions": 4},
+                      {"item": "Amandes effilées", "quantity": "50 g", "portions": 4},
+                      {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet grillé au romarin et miel",
+                    "categorie": "Plat chaud",
+                    "image":"https://cdn.recipes.lidl/images/fr-FR/fr-FR_bd7e00bf-97ea-422b-a683-b5cf6ab3fdd2/recipe_detail_984x657_S07_Poulet_confit_au_miel_et_au_romarin.jpg",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Romarin frais", "quantity": "2 brins", "portions": 4},
+                      {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "Au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet sauté au brocoli et sésame",
+                    "categorie": "Plat chaud",
+                    "image":"https://cdn-akamai.lkk.com/-/media/recipe-sesame-chicken-with-broccoli.jpg?h=465&iar=0&w=600&hash=F6F62E3E6268C1B070BE5B7B973D24C3",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Brocoli", "quantity": "200 g", "portions": 4},
+                      {"item": "Graines de sésame", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Sauce soja", "quantity": "3 c. à soupe", "portions": 4},
+                      {"item": "Huile de sésame", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet aux poires et curry doux",
+                    "categorie": "Plat chaud",
+                    "image":"https://img.cuisineaz.com/1024x576/2024/12/08/i202940-sauce-de-poulet-au-curry-et-ses-poireaux.webp",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Poires", "quantity": "2 (250 g)", "portions": 4},
+                      {"item": "Curry doux", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet au citron confit et olives",
+                    "categorie": "Plat chaud",
+                    "image":"https://i.ytimg.com/vi/YWhDD7l9NtE/maxresdefault.jpg",
+                    "ingredients": [
+                      {"item": "Cuisses de poulet", "quantity": "800 g", "portions": 4},
+                      {"item": "Citron confit", "quantity": "1", "portions": 4},
+                      {"item": "Olives vertes", "quantity": "50 g", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet sauté aux épices marocaines",
+                    "categorie": "Plat chaud",
+                    "image":"https://img.cuisineaz.com/660x495/2013/12/20/i79008-photo-de-tajine-de-poulet-aux-epices.webp",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Paprika", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Cumin", "quantity": "1 c. à café", "portions": 4},
+                      {"item": "Coriandre moulue", "quantity": "1 c. à café", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Poulet au lait de coco et gingembre",
+                    "categorie": "Plat chaud",
+                    "image":"https://kissmychef.com/wp-content/uploads/2021/04/poulet.png",
+                    "ingredients": [
+                      {"item": "Blancs de poulet", "quantity": "500 g", "portions": 4},
+                      {"item": "Lait de coco", "quantity": "200 ml", "portions": 4},
+                      {"item": "Gingembre frais râpé", "quantity": "1 c. à café", "portions": 4},
+                      {"item": "Oignon", "quantity": "1 moyen (100 g)", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Croque-monsieur au fromage et jambon",
+                    "categorie": "Plat chaud",
+                    "image":"https://resize.prod.femina.ladmedia.fr/rblr/1200,806/img/var/2022-11/recettes-croque-monsieur-originaux.jpg",
+                    "ingredients": [
+                      {"item": "Pain de mie", "quantity": "8 tranches", "portions": 4},
+                      {"item": "Jambon", "quantity": "4 tranches", "portions": 4},
+                      {"item": "Fromage râpé (emmental)", "quantity": "100 g", "portions": 4},
+                      {"item": "Beurre", "quantity": "20 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tarte au fromage et épinards",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.rustica.fr/images/tarte-salee-epinard-fromage-normand.jpg",
+                    "ingredients": [
+                      {"item": "Pâte brisée", "quantity": "1 rouleau", "portions": 4},
+                      {"item": "Épinards frais", "quantity": "300 g", "portions": 4},
+                      {"item": "Fromage de chèvre", "quantity": "150 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "3", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Roulés de courgettes au fromage",
+                    "categorie": "Plat chaud",
+                    "image":"https://cuisiner-les-courgettes.com/wp-content/uploads/2024/07/recette-roules-de-courgette-apero-768x511.webp",
+                    "ingredients": [
+                      {"item": "Courgettes", "quantity": "400 g", "portions": 4},
+                      {"item": "Fromage frais", "quantity": "150 g", "portions": 4},
+                      {"item": "Ail", "quantity": "2 gousses", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Soufflé au fromage",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.agrilait.fr/wp-content/uploads/2021/08/recette-souffle-au-fromage-agrilait-min-scaled.jpg",
+                    "ingredients": [
+                      {"item": "Beurre", "quantity": "40 g", "portions": 4},
+                      {"item": "Farine", "quantity": "40 g", "portions": 4},
+                      {"item": "Lait", "quantity": "250 ml", "portions": 4},
+                      {"item": "Fromage râpé (gruyère)", "quantity": "150 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "4", "portions": 4},
+                      {"item": "Sel", "quantity": "1/2 c. à café", "portions": 4},
+                      {"item": "Poivre", "quantity": "1/4 c. à café", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Raclette classique",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.hervecuisine.com/wp-content/uploads/2017/12/recette-raclette-1024x683.jpg",
+                    "ingredients": [
+                      {"item": "Fromage à raclette", "quantity": "600 g", "portions": 4},
+                      {"item": "Pommes de terre", "quantity": "800 g", "portions": 4},
+                      {"item": "Charcuterie variée (jambon, salami, rosette)", "quantity": "200 g", "portions": 4},
+                      {"item": "Cornichons", "quantity": "50 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tartiflette savoyarde",
+                    "categorie": "Plat chaud",
+                    "image":"https://atelierdefrancis.com/wp-content/uploads/2024/12/tartiflette.webp",
+                    "ingredients": [
+                      {"item": "Pommes de terre", "quantity": "800 g", "portions": 4},
+                      {"item": "Reblochon", "quantity": "500 g", "portions": 4},
+                      {"item": "Lardons", "quantity": "150 g", "portions": 4},
+                      {"item": "Oignons", "quantity": "2", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "150 ml", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Reblochon au four",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.lespepitesdenoisette.fr/wp-content/uploads/2018/02/Reblochon-8-sur-11.jpg",
+                    "ingredients": [
+                      {"item": "Reblochon", "quantity": "1 entier", "portions": 4},
+                      {"item": "Pommes de terre", "quantity": "400 g", "portions": 4},
+                      {"item": "Oignons", "quantity": "1", "portions": 4},
+                      {"item": "Pain", "quantity": "4 tranches", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Reblochon au miel",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.masculin.com/wp-content/uploads/sites/2/2024/02/5-recettes-inedites-a-base-de-reblochon-pour-surprendre-vos-convives.jpg",
+                    "ingredients": [
+                      {"item": "Reblochon", "quantity": "1 entier", "portions": 4},
+                      {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Noix", "quantity": "30 g", "portions": 4},
+                      {"item": "Pain", "quantity": "4 tranches", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Mini-cakes au fromage et jambon",
+                    "categorie": "Entrée",
+                    "image":"https://img.cuisineaz.com/1024x576/2013/12/20/i31642-petits-cakes-jambon-vache-qui-rit.webp",
+                    "ingredients": [
+                      {"item": "Farine", "quantity": "150 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "3", "portions": 4},
+                      {"item": "Lait", "quantity": "100 ml", "portions": 4},
+                      {"item": "Huile", "quantity": "50 ml", "portions": 4},
+                      {"item": "Fromage râpé (emmental)", "quantity": "100 g", "portions": 4},
+                      {"item": "Jambon", "quantity": "100 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Salade de mozzarella et pesto",
+                    "categorie": "Entrée",
+                    "image":"https://i0.wp.com/latambouilledebouille.com/wp-content/uploads/2021/08/preparation-salade-tomate-mozza-pesto.jpg?fit=1417%2C889&ssl=1",
+                    "ingredients": [
+                      {"item": "Mozzarella", "quantity": "200 g", "portions": 4},
+                      {"item": "Tomates", "quantity": "200 g", "portions": 4},
+                      {"item": "Basilic frais", "quantity": "10 feuilles", "portions": 4},
+                      {"item": "Pesto", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Œufs cocotte au fromage",
+                    "categorie": "Entrée",
+                    "image":"https://www.lescocottesmoelleuses.fr/wp-content/uploads/2024/05/1714606392_recette-facile-doeuf-cocotte-au-jambon-et-fromage-degustez-en-toute-simplicite.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "4", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                      {"item": "Fromage râpé (emmental)", "quantity": "50 g", "portions": 4},
+                      {"item": "Jambon", "quantity": "50 g", "portions": 4},
+                      {"item": "Sel", "quantity": "1/2 c. à café", "portions": 4},
+                      {"item": "Poivre", "quantity": "1/4 c. à café", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Chaussons au fromage et épinards",
+                    "categorie": "Entrée",
+                    "image":"https://i-sam.unimedias.fr/2022/05/17/chaussons_aux_epinards.jpg?auto=format%2Ccompress&cs=tinysrgb&w=1200",
+                    "ingredients": [
+                      {"item": "Pâte feuilletée", "quantity": "2 rouleaux", "portions": 4},
+                      {"item": "Épinards frais", "quantity": "200 g", "portions": 4},
+                      {"item": "Fromage frais", "quantity": "100 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "1", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Croustillants au fromage et champignons",
+                    "categorie": "Entrée",
+                    "image":"https://mrcuisto.com/assets/images/1737005994013-qnr3dctj.webp",
+                    "ingredients": [
+                      {"item": "Feuilles de brick", "quantity": "4", "portions": 4},
+                      {"item": "Fromage râpé (gruyère)", "quantity": "100 g", "portions": 4},
+                      {"item": "Champignons", "quantity": "150 g", "portions": 4},
+                      {"item": "Beurre", "quantity": "20 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tartine chaude au chèvre et miel",
+                    "categorie": "Entrée",
+                    "image":"https://lamiellerie.fr/cdn/shop/articles/Recette-tartine-chevre-miel-de-tilleul-la-miellerie-80649737.jpg?v=1729613725",
+                    "ingredients": [
+                      {"item": "Pain de campagne", "quantity": "4 tranches", "portions": 4},
+                      {"item": "Fromage de chèvre", "quantity": "100 g", "portions": 4},
+                      {"item": "Miel", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Noix concassées", "quantity": "20 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Œufs à la coque",
+                    "categorie": "Plat chaud",
+                    "image":"https://cache.marieclaire.fr/data/photo/w1200_h630_ci/1mm/recettes-faire-oeuf-a-la-coque.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "1 par personne", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs mollets",
+                    "categorie": "Plat chaud",
+                    "image":"https://assets.afcdn.com/recipe/20190409/90602_w1024h768c1cx1886cy2147cxt0cyt0cxb20955cyb23861.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "1 par personne", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs durs",
+                    "categorie": "Plat chaud",
+                    "image":"https://image.over-blog.com/Bwo0FVPcLoPgBbJSvoqC5mtkuKc=/filters:no_upscale()/image%2F1158801%2F20240331%2Fob_64355d_img-20240331-wa0005.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "1 par personne", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs brouillés",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.papillesetpapillotes.com/wp-content/uploads/2024/02/OEUFS-BROUILLE-EPICES-1024x684.jpg.webp",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "2 par personne", "portions": 1},
+                      {"item": "Beurre", "quantity": "10 g", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs sur le plat",
+                    "categorie": "Plat chaud",
+                    "image":"https://res.cloudinary.com/hv9ssmzrz/image/fetch/c_fill,f_auto,h_630,q_auto,w_1200/https://s3-eu-west-1.amazonaws.com/images-ca-1-0-1-eu/tag_photos/original/45418/oeuf-au-plat-pixabay-bread-1836411_1280.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "1 par personne", "portions": 1},
+                      {"item": "Huile ou beurre", "quantity": "1 c. à café", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs pochés",
+                    "categorie": "Plat chaud",
+                    "image":"https://i.notretemps.com/1200x0/smart/2024/11/20/oeuf-poche.jpeg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "1 par personne", "portions": 1},
+                      {"item": "Vinaigre blanc", "quantity": "1 c. à soupe", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Omelette",
+                    "categorie": "Plat chaud",
+                    "image":"https://blog.pourdebon.com/wp-content/uploads/2018/03/omelette.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "2 à 3 par personne", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Beurre", "quantity": "10 g", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs cocotte",
+                    "categorie": "Plat chaud",
+                    "image":"https://img.cuisineaz.com/960x504/2020/03/05/i152278-oeuf-cocotte-parmentier.jpeg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "1 par ramequin", "portions": 1},
+                      {"item": "Crème fraîche", "quantity": "2 c. à soupe", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs au four",
+                    "categorie": "Plat chaud",
+                    "image":"https://recettes.precuttech.com/wp-content/uploads/2025/01/oeufs-cocottes-au-four-2.jpeg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "2 par personne", "portions": 1},
+                      {"item": "Fromage", "quantity": "50 g", "portions": 1},
+                      {"item": "Crème", "quantity": "2 c. à soupe", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs marinés",
+                    "categorie": "Plat chaud",
+                    "image":"https://lesoeufs.ca/wp-content/uploads/2024/06/ramen-egg-1280x720-1.jpg",
+                    "ingredients": [
+                      {"item": "Œufs durs", "quantity": "2 par personne", "portions": 1},
+                      {"item": "Sauce soja", "quantity": "50 ml", "portions": 1},
+                      {"item": "Épices au choix", "quantity": "1 c. à café", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs bénédictine",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.francoislambert.one/cdn/shop/articles/oeufs_benedictines.webp?v=1718375392",
+                    "ingredients": [
+                      {"item": "Œufs pochés", "quantity": "1 par personne", "portions": 1},
+                      {"item": "Muffin anglais", "quantity": "1 par personne", "portions": 1},
+                      {"item": "Jambon", "quantity": "1 tranche", "portions": 1},
+                      {"item": "Sauce hollandaise", "quantity": "2 c. à soupe", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Omelette aux herbes",
+                    "categorie": "Plat chaud",
+                    "image":"https://www.enviedebienmanger.fr/sites/default/files/2023-04/Omelette_roulee_aux_fines_herbes.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "2-3 par personne", "portions": 1},
+                      {"item": "Beurre", "quantity": "10 g", "portions": 1},
+                      {"item": "Ciboulette et persil", "quantity": "1 c. à soupe", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Omelette espagnole / tortilla",
+                    "categorie": "Plat chaud",
+                    "image":"https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1KsZjA.img?w=2000&h=1333&m=4&q=94",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "3 par personne", "portions": 1},
+                      {"item": "Pommes de terre", "quantity": "150 g", "portions": 1},
+                      {"item": "Oignons", "quantity": "1 moyen", "portions": 1},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Omelette soufflée",
+                    "categorie": "Plat chaud",
+                    "image":"https://fr-chatelaine.mblycdn.com/uploads/frch/2020/04/OmeletteSoufflee_iStock_1280x720.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "3 par personne", "portions": 1},
+                      {"item": "Beurre", "quantity": "10 g", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs shakshuka",
+                    "categorie": "Plat chaud",
+                    "image":"https://mccormick.widen.net/content/mrogmukvoz/original/shakshuka_2000x1125.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "2 par personne", "portions": 1},
+                      {"item": "Sauce tomate épicée", "quantity": "150 ml", "portions": 1},
+                      {"item": "Poivrons", "quantity": "50 g", "portions": 1},
+                      {"item": "Oignons", "quantity": "1 petit", "portions": 1},
+                      {"item": "Épices (paprika, cumin…)", "quantity": "1 c. à café", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Œufs brouillés aux légumes",
+                    "categorie": "Plat chaud",
+                    "image":"https://lespapillesdekaren.com/wp-content/uploads/2025/04/wp_348883_ufs-brouilles-aux-courgettes-et-au-cu.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "2 par personne", "portions": 1},
+                      {"item": "Légumes sautés (poivrons, champignons…)", "quantity": "100 g", "portions": 1},
+                      {"item": "Beurre", "quantity": "10 g", "portions": 1},
+                      {"item": "Sel", "quantity": "1 pincée", "portions": 1},
+                      {"item": "Poivre", "quantity": "1 pincée", "portions": 1}
+                    ]
+                  },
+                  {
+                    "name": "Tartare de saumon",
+                    "categorie": "Entrée",
+                    "image":"https://img-3.journaldesfemmes.fr/0caTle5GJqVFOBtcUrrKAAzFIQI=/1500x/smart/f6b02802d3174d49a506807b885aade6/ccmcms-jdf/38894984.jpg",
+                    "ingredients": [
+                      {"item": "Saumon frais", "quantity": "200 g", "portions": 4},
+                      {"item": "Citron", "quantity": "1", "portions": 4},
+                      {"item": "Ciboulette", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Terrine de légumes",
+                    "categorie": "Entrée",
+                    "image":"https://grainedepices.fr/wp-content/uploads/2024/12/1734572232-recette-de-terrine-printaniere-aux-legumes-et-aromates-1024x585.jpg",
+                    "ingredients": [
+                      {"item": "Courgettes", "quantity": "200 g", "portions": 4},
+                      {"item": "Carottes", "quantity": "150 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "3", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Rouleaux de printemps",
+                    "categorie": "Entrée",
+                    "image":"https://cuisine-addict.com/wp-content/uploads/2016/09/rouleau-printemps-bayadere-legume.jpg",
+                    "ingredients": [
+                      {"item": "Galettes de riz", "quantity": "8", "portions": 4},
+                      {"item": "Crevettes cuites", "quantity": "200 g", "portions": 4},
+                      {"item": "Vermicelles de riz", "quantity": "50 g", "portions": 4},
+                      {"item": "Laitue", "quantity": "100 g", "portions": 4},
+                      {"item": "Menthe", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Brochettes de légumes grillés",
+                    "categorie": "Entrée",
+                    "image":"https://www.mavieencouleurs.fr/sites/default/files/styles/max_1300x1300/public/2024-06/header_brochettes_legumes.jpg.webp?itok=cMUZvHjf",
+                    "ingredients": [
+                      {"item": "Poivrons", "quantity": "2", "portions": 4},
+                      {"item": "Courgettes", "quantity": "2", "portions": 4},
+                      {"item": "Champignons", "quantity": "150 g", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Herbes de Provence", "quantity": "1 c. à café", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tartare de tomates anciennes",
+                    "categorie": "Entrée",
+                    "image":"https://adelepomme.wordpress.com/wp-content/uploads/2017/06/tartare-de-tomates-dantan-et-fromage-montbrisonnais-adelepomme-2.jpg?w=584",
+                    "ingredients": [
+                      {"item": "Tomates anciennes", "quantity": "300 g", "portions": 4},
+                      {"item": "Basilic frais", "quantity": "10 feuilles", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Carpaccio de courgettes au parmesan",
+                    "categorie": "Entrée",
+                    "image":"https://recipecontent.fooby.ch/15971_3-2_1920-1280.jpg",
+                    "ingredients": [
+                      {"item": "Courgettes", "quantity": "2", "portions": 4},
+                      {"item": "Parmesan", "quantity": "50 g", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Citron", "quantity": "1", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tatin de tomates cerises",
+                    "categorie": "Entrée",
+                    "image":"https://assets.afcdn.com/recipe/20171019/73428_w1024h768c1cx2304cy1728cxt0cyt0cxb4608cyb3456.jpg",
+                    "ingredients": [
+                      {"item": "Pâte feuilletée", "quantity": "1 rouleau", "portions": 4},
+                      {"item": "Tomates cerises", "quantity": "200 g", "portions": 4},
+                      {"item": "Sucre", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Beurre", "quantity": "20 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Velouté de courgettes au fromage frais",
+                    "categorie": "Entrée",
+                    "image":"https://www.1001recettes.net/wp-content/uploads/2024/08/1722901371_veloute-de-courgettes-au-fromage-frais-recette-facile-et-onctueuse-1024x701.jpg",
+                    "ingredients": [
+                      {"item": "Courgettes", "quantity": "300 g", "portions": 4},
+                      {"item": "Fromage frais", "quantity": "50 g", "portions": 4},
+                      {"item": "Oignon", "quantity": "1", "portions": 4},
+                      {"item": "Bouillon de légumes", "quantity": "500 ml", "portions": 4},
+                      {"item": "Sel et poivre", "quantity": "au goût", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Galettes de quinoa aux légumes",
+                    "categorie": "Entrée",
+                    "image":"https://img.cuisine-etudiant.fr/image/recette/800500/f50d39708727ece6bfcbccd8067275a4-recipe.jpg",
+                    "ingredients": [
+                      {"item": "Quinoa cuit", "quantity": "150 g", "portions": 4},
+                      {"item": "Carottes râpées", "quantity": "100 g", "portions": 4},
+                      {"item": "Oignons", "quantity": "1", "portions": 4},
+                      {"item": "Œufs", "quantity": "2", "portions": 4},
+                      {"item": "Farine", "quantity": "30 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tartare de courgettes et feta",
+                    "categorie": "Entrée",
+                    "image":"https://www.ramenelapopotte.com/sites/default/files/tartare_courgettes_feta.jpg",
+                    "ingredients": [
+                      {"item": "Courgettes", "quantity": "2", "portions": 4},
+                      {"item": "Feta", "quantity": "100 g", "portions": 4},
+                      {"item": "Menthe fraîche", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Citron", "quantity": "1", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Rillettes de thon",
+                    "categorie": "Entrée",
+                    "image":"https://www.apero-bordeaux.fr/wp-content/uploads/2025/04/elle-a-prepare-ces-rillettes-au-thon-en-10-minutes…-tout-le-monde-a-demande-la-recette-a-la-premiere-bouchee.webp",
+                    "ingredients": [
+                      {"item": "Thon en boîte", "quantity": "200 g", "portions": 4},
+                      {"item": "Fromage frais", "quantity": "100 g", "portions": 4},
+                      {"item": "Ciboulette", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Citron", "quantity": "1/2", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Beignets de courgettes",
+                    "categorie": "Entrée",
+                    "image":"https://recette.supertoinette.com/new/2020-09/beignets-courgettes-mwfz-1200.webp",
+                    "ingredients": [
+                      {"item": "Courgettes râpées", "quantity": "200 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "2", "portions": 4},
+                      {"item": "Farine", "quantity": "100 g", "portions": 4},
+                      {"item": "Fromage râpé", "quantity": "50 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Croquettes de pois chiches",
+                    "categorie": "Entrée",
+                    "image":"https://www.healthyfoodcreation.fr/wp-content/uploads/2024/02/CROQUETTES-1.jpg",
+                    "ingredients": [
+                      {"item": "Pois chiches cuits", "quantity": "200 g", "portions": 4},
+                      {"item": "Oignon", "quantity": "1", "portions": 4},
+                      {"item": "Ail", "quantity": "1 gousse", "portions": 4},
+                      {"item": "Cumin", "quantity": "1 c. à café", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Mousse de betteraves au fromage frais",
+                    "categorie": "Entrée",
+                    "image":"https://dxm.dam.savencia.com/api/wedia/dam/variation/fix635d9eidk9gq3sewn64daazetojuzc8nrcie/savencia_2000_webp",
+                    "ingredients": [
+                      {"item": "Betteraves cuites", "quantity": "200 g", "portions": 4},
+                      {"item": "Fromage frais", "quantity": "100 g", "portions": 4},
+                      {"item": "Citron", "quantity": "1/2", "portions": 4},
+                      {"item": "Ciboulette", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Rillettes de saumon fumé",
+                    "categorie": "Entrée",
+                    "image":"https://kissmychef.com/wp-content/uploads/2021/08/rillettes.png",
+                    "ingredients": [
+                      {"item": "Saumon fumé", "quantity": "150 g", "portions": 4},
+                      {"item": "Fromage frais", "quantity": "100 g", "portions": 4},
+                      {"item": "Citron", "quantity": "1/2", "portions": 4},
+                      {"item": "Aneth", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Terrine de poisson",
+                    "categorie": "Entrée",
+                    "image":"https://www.epicurien.be/magazine/00-img-epicurien/recettes-w2000/terrine-de-poisson-saumon-entree-froide.jpg",
+                    "ingredients": [
+                      {"item": "Poisson blanc", "quantity": "200 g", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "100 ml", "portions": 4},
+                      {"item": "Œufs", "quantity": "2", "portions": 4},
+                      {"item": "Herbes aromatiques", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Gaspacho andalou",
+                    "categorie": "Entrée",
+                    "image":"https://ffcuisine.fr/wp-content/uploads/2025/05/1748268104-gaspacho-andalou-authentique-la-recette-originale-pour-une-explosion-de-fraicheur.jpg",
+                    "ingredients": [
+                      {"item": "Tomates bien mûres", "quantity": "400 g", "portions": 4},
+                      {"item": "Concombre", "quantity": "1", "portions": 4},
+                      {"item": "Poivron rouge", "quantity": "1", "portions": 4},
+                      {"item": "Huile d'olive", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Vinaigre", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Accras de morue",
+                    "categorie": "Entrée",
+                    "image":"https://www.lessecretsduchef.be/img/cms/AdobeStock_82683843.jpeg",
+                    "ingredients": [
+                      {"item": "Morue dessalée", "quantity": "200 g", "portions": 4},
+                      {"item": "Farine", "quantity": "100 g", "portions": 4},
+                      {"item": "Œufs", "quantity": "2", "portions": 4},
+                      {"item": "Persil", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Ail", "quantity": "1 gousse", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Velouté de patate douce",
+                    "categorie": "Entrée",
+                    "image":"https://www.healthyfoodcreation.fr/wp-content/uploads/2022/11/IMG_0292.jpg",
+                    "ingredients": [
+                      {"item": "Patates douces", "quantity": "300 g", "portions": 4},
+                      {"item": "Oignon", "quantity": "1", "portions": 4},
+                      {"item": "Bouillon de légumes", "quantity": "500 ml", "portions": 4},
+                      {"item": "Crème", "quantity": "50 ml", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Soupe froide de concombre et yaourt",
+                    "categorie": "Entrée",
+                    "image":"https://ffcuisine.fr/wp-content/uploads/2025/06/1748933336-soupe-froide-de-concombre-a-la-menthe-et-yaourt-grec-lalliee-fraicheur-express-pour-les-chaudes-journees-1024x585.jpg",
+                    "ingredients": [
+                      {"item": "Concombre", "quantity": "2", "portions": 4},
+                      {"item": "Yaourt nature", "quantity": "200 g", "portions": 4},
+                      {"item": "Menthe fraîche", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Ail", "quantity": "1/2 gousse", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Salade de lentilles",
+                    "categorie": "Entrée",
+                    "image":"https://www.lesfruitsetlegumesfrais.com/app/uploads/2024/06/salade-lentille-paysage.jpg",
+                    "ingredients": [
+                      {"item": "Lentilles vertes", "quantity": "200 g", "portions": 4},
+                      {"item": "Oignon rouge", "quantity": "1", "portions": 4},
+                      {"item": "Tomates cerises", "quantity": "150 g", "portions": 4},
+                      {"item": "Vinaigrette", "quantity": "3 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Beignets de crevettes",
+                    "categorie": "Entrée",
+                    "image":"https://img-3.journaldesfemmes.fr/Sdz1rGwBl1g_1DDSu4EyO8DyPSU=/1500x/smart/511e65f00671422abd8d264174e23ff5/ccmcms-jdf/39941329.jpg",
+                    "ingredients": [
+                      {"item": "Crevettes décortiquées", "quantity": "200 g", "portions": 4},
+                      {"item": "Farine", "quantity": "100 g", "portions": 4},
+                      {"item": "Œuf", "quantity": "1", "portions": 4},
+                      {"item": "Huile de friture", "quantity": "200 ml", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tarte fine aux légumes",
+                    "categorie": "Entrée",
+                    "image":"https://planetezerodechet.fr/wp-content/uploads/2022/06/tarte-ete-legumes-repas-plat-quiche.jpeg",
+                    "ingredients": [
+                      {"item": "Pâte feuilletée", "quantity": "1 rouleau", "portions": 4},
+                      {"item": "Courgettes", "quantity": "100 g", "portions": 4},
+                      {"item": "Tomates", "quantity": "100 g", "portions": 4},
+                      {"item": "Fromage de chèvre", "quantity": "80 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Caviar d’aubergines",
+                    "categorie": "Entrée",
+                    "image":"https://turbigo-gourmandises.fr/wp-content/uploads/2012/06/caviar-d-aubergines-1.jpg",
+                    "ingredients": [
+                      {"item": "Aubergines", "quantity": "2", "portions": 4},
+                      {"item": "Huile d’olive", "quantity": "2 c. à soupe", "portions": 4},
+                      {"item": "Citron", "quantity": "1/2", "portions": 4},
+                      {"item": "Ail", "quantity": "1 gousse", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Fritata aux légumes",
+                    "categorie": "Entrée",
+                    "image":"https://www.purerecette.com/wp-content/uploads/2025/04/frittata-aux-legumes-1.jpg.webp",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "4", "portions": 4},
+                      {"item": "Courgettes", "quantity": "100 g", "portions": 4},
+                      {"item": "Poivrons", "quantity": "100 g", "portions": 4},
+                      {"item": "Fromage râpé", "quantity": "50 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Millefeuille de tomates et mozzarella",
+                    "categorie": "Entrée",
+                    "image":"https://img.over-blog.com/600x371/2/77/06/74/2eme-dossier-2014/jolie-tomate-mozza.jpg",
+                    "ingredients": [
+                      {"item": "Tomates", "quantity": "3", "portions": 4},
+                      {"item": "Mozzarella", "quantity": "150 g", "portions": 4},
+                      {"item": "Basilic", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Huile d’olive", "quantity": "1 c. à soupe", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Soupe froide de petits pois à la menthe",
+                    "categorie": "Entrée",
+                    "image":"https://legardemangerdusud.com/wp-content/uploads/2025/04/1744585932-veloute-de-petits-pois-a-la-menthe-recette-rafraichissante-1024x585.jpg",
+                    "ingredients": [
+                      {"item": "Petits pois", "quantity": "200 g", "portions": 4},
+                      {"item": "Bouillon de légumes", "quantity": "300 ml", "portions": 4},
+                      {"item": "Menthe fraîche", "quantity": "1 c. à soupe", "portions": 4},
+                      {"item": "Crème fraîche", "quantity": "50 ml", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Nems aux légumes",
+                    "categorie": "Entrée",
+                    "image":"https://static.thiriet.com/data/common_public/gallery_images/site/18756/18774/111606,4_nems_legumes.jpg",
+                    "ingredients": [
+                      {"item": "Feuilles de riz", "quantity": "8", "portions": 4},
+                      {"item": "Carottes râpées", "quantity": "100 g", "portions": 4},
+                      {"item": "Chou chinois", "quantity": "100 g", "portions": 4},
+                      {"item": "Champignons noirs", "quantity": "50 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Panna cotta à la vanille",
+                    "categorie": "Dessert",
+                    "image":"https://recipesblob.oetker.ch/assets/fcd2682efe76433b8c494c92760bea00/1440x580/vanille-panna-cotta.jpg",
+                    "ingredients": [
+                      {"item": "Crème liquide", "quantity": "500 ml", "portions": 4},
+                      {"item": "Sucre", "quantity": "80 g", "portions": 4},
+                      {"item": "Gélatine", "quantity": "3 feuilles", "portions": 4},
+                      {"item": "Gousse de vanille", "quantity": "1", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Charlotte aux fraises",
+                    "categorie": "Dessert",
+                    "image":"https://www.surprisesetgourmandises.fr/wp-content/uploads/2023/05/charlotte-aux-fraises09-1200x900.jpg",
+                    "ingredients": [
+                      {"item": "Biscuits à la cuillère", "quantity": "24", "portions": 6},
+                      {"item": "Fraises", "quantity": "400 g", "portions": 6},
+                      {"item": "Crème fouettée", "quantity": "250 ml", "portions": 6},
+                      {"item": "Sucre", "quantity": "80 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Pavlova",
+                    "categorie": "Dessert",
+                    "image":"https://www.giallozafferano.fr/images/9-969/Pavlova_1200x800.jpg",
+                    "ingredients": [
+                      {"item": "Blancs d'œufs", "quantity": "4", "portions": 6},
+                      {"item": "Sucre", "quantity": "200 g", "portions": 6},
+                      {"item": "Crème fouettée", "quantity": "200 ml", "portions": 6},
+                      {"item": "Fruits frais", "quantity": "200 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Mille-feuille à la crème pâtissière",
+                    "categorie": "Dessert",
+                    "image":"https://vocationpatisserie.com/wp-content/uploads/2024/11/millefeuille_presentation07.png",
+                    "ingredients": [
+                      {"item": "Pâte feuilletée", "quantity": "3 plaques", "portions": 6},
+                      {"item": "Crème pâtissière", "quantity": "400 g", "portions": 6},
+                      {"item": "Sucre glace", "quantity": "30 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Kouglof",
+                    "categorie": "Dessert",
+                    "image":"https://www.grainedegateau.com/wp-content/uploads/2024/10/1728862906_recette-du-kouglof-traditionnel-alsacien-1024x585.jpg",
+                    "ingredients": [
+                      {"item": "Farine", "quantity": "500 g", "portions": 8},
+                      {"item": "Levure de boulanger", "quantity": "20 g", "portions": 8},
+                      {"item": "Lait", "quantity": "200 ml", "portions": 8},
+                      {"item": "Raisins secs", "quantity": "100 g", "portions": 8}
+                    ]
+                  },
+                  {
+                    "name": "Choux à la crème",
+                    "categorie": "Dessert",
+                    "image":"https://chefcuisto.com/files/2008/08/choux-creme.jpg",
+                    "ingredients": [
+                      {"item": "Pâte à choux", "quantity": "300 g", "portions": 6},
+                      {"item": "Crème chantilly", "quantity": "250 ml", "portions": 6},
+                      {"item": "Sucre glace", "quantity": "30 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Cannelés bordelais",
+                    "categorie": "Dessert",
+                    "image":"https://www.papillesetpupilles.fr/opengraph_image/7650",
+                    "ingredients": [
+                      {"item": "Lait", "quantity": "500 ml", "portions": 8},
+                      {"item": "Farine", "quantity": "100 g", "portions": 8},
+                      {"item": "Sucre", "quantity": "200 g", "portions": 8},
+                      {"item": "Rhum", "quantity": "2 c. à soupe", "portions": 8}
+                    ]
+                  },
+                  {
+                    "name": "Galette des rois frangipane",
+                    "categorie": "Dessert",
+                    "image":"https://empreintesucree.fr/wp-content/uploads/2022/01/1-galette-des-rois-frangipane-recette-empreinte-sucree.jpg",
+                    "ingredients": [
+                      {"item": "Pâte feuilletée", "quantity": "2 disques", "portions": 8},
+                      {"item": "Poudre d’amandes", "quantity": "100 g", "portions": 8},
+                      {"item": "Beurre", "quantity": "100 g", "portions": 8},
+                      {"item": "Sucre", "quantity": "100 g", "portions": 8}
+                    ]
+                  },
+                  {
+                    "name": "Baba au rhum",
+                    "categorie": "Dessert",
+                    "image":"https://cuisinedaubery.com/wp-content/uploads/2024/08/baba_rhum_conticini-02-A01.jpg",
+                    "ingredients": [
+                      {"item": "Farine", "quantity": "250 g", "portions": 6},
+                      {"item": "Levure de boulanger", "quantity": "15 g", "portions": 6},
+                      {"item": "Rhum", "quantity": "100 ml", "portions": 6},
+                      {"item": "Sucre", "quantity": "100 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Parfait glacé aux fruits",
+                    "categorie": "Dessert",
+                    "image":"https://cakelicious.ch/modules/prestablog/views/img/grid-for-1-7/up-img/381.jpg",
+                    "ingredients": [
+                      {"item": "Crème liquide", "quantity": "250 ml", "portions": 4},
+                      {"item": "Sucre", "quantity": "80 g", "portions": 4},
+                      {"item": "Fruits frais", "quantity": "200 g", "portions": 4},
+                      {"item": "Blancs d'œufs", "quantity": "2", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Forêt-Noire",
+                    "categorie": "Dessert",
+                    "image":"https://www.albal.fr/portal/pics/Rezepte/Foret-Noire/foret-noire_OG-min.jpg",
+                    "ingredients": [
+                      {"item": "Génoise au chocolat", "quantity": "1", "portions": 8},
+                      {"item": "Crème chantilly", "quantity": "400 ml", "portions": 8},
+                      {"item": "Cerises", "quantity": "300 g", "portions": 8},
+                      {"item": "Kirsch", "quantity": "50 ml", "portions": 8}
+                    ]
+                  },
+                  {
+                    "name": "Tarte aux fraises",
+                    "categorie": "Dessert",
+                    "image":"https://l-herboriste.com/wp-content/uploads/2021/04/Tarte-aux-fraises.jpg",
+                    "ingredients": [
+                      {"item": "Pâte sablée", "quantity": "1", "portions": 6},
+                      {"item": "Crème pâtissière", "quantity": "300 g", "portions": 6},
+                      {"item": "Fraises", "quantity": "400 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Moelleux à la châtaigne",
+                    "categorie": "Dessert",
+                    "image":"https://www.aubenas-vals.com/app/uploads/2025/06/moelleux-chataignea-rimmabondarenko.webp",
+                    "ingredients": [
+                      {"item": "Crème de marrons", "quantity": "500 g", "portions": 6},
+                      {"item": "Œufs", "quantity": "4", "portions": 6},
+                      {"item": "Beurre", "quantity": "100 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Riz au lait",
+                    "categorie": "Dessert",
+                    "image":"https://cache.magazine-avantages.fr/data/photo/w1000_ci/6b/la-meilleure-recette-de-riz-au-lait.jpg",
+                    "ingredients": [
+                      {"item": "Riz rond", "quantity": "150 g", "portions": 4},
+                      {"item": "Lait", "quantity": "1 L", "portions": 4},
+                      {"item": "Sucre", "quantity": "80 g", "portions": 4},
+                      {"item": "Vanille", "quantity": "1 gousse", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Tarte aux myrtilles",
+                    "categorie": "Dessert",
+                    "image":"https://www.lescocottesmoelleuses.fr/wp-content/uploads/2025/07/1751497691-tarte-aux-myrtilles-la-recette-inratable-et-savoureuse-1024x585.jpg",
+                    "ingredients": [
+                      {"item": "Pâte sablée", "quantity": "1", "portions": 6},
+                      {"item": "Myrtilles", "quantity": "400 g", "portions": 6},
+                      {"item": "Sucre", "quantity": "50 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Poires pochées au vin rouge",
+                    "categorie": "Dessert",
+                    "image":"https://stars-ecomnew-prod-assets.s3.eu-west-3.amazonaws.com/Poire_pochee_article_029c530353.jpg",
+                    "ingredients": [
+                      {"item": "Poires", "quantity": "4", "portions": 4},
+                      {"item": "Vin rouge", "quantity": "750 ml", "portions": 4},
+                      {"item": "Sucre", "quantity": "150 g", "portions": 4},
+                      {"item": "Cannelle", "quantity": "1 bâton", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Soufflé au Grand Marnier",
+                    "categorie": "Dessert",
+                    "image":"https://www.arts-et-gastronomie.com/wp-content/uploads/2022/04/Le-souffle-au-Grand-Marnier-e1666596617408.jpg",
+                    "ingredients": [
+                      {"item": "Œufs", "quantity": "4", "portions": 4},
+                      {"item": "Sucre", "quantity": "80 g", "portions": 4},
+                      {"item": "Grand Marnier", "quantity": "50 ml", "portions": 4},
+                      {"item": "Beurre", "quantity": "20 g", "portions": 4}
+                    ]
+                  },
+                  {
+                    "name": "Gaufres maison",
+                    "categorie": "Dessert",
+                    "image":"https://img-3.journaldesfemmes.fr/Sn_ZeOs3-2-MUgAp9GVNbJ2nS2w=/820x546/smart/2bfd980f615d4ddc8d91cc1d81a274a2/ccmcms-jdf/13758963.jpg",
+                    "ingredients": [
+                      {"item": "Farine", "quantity": "250 g", "portions": 6},
+                      {"item": "Lait", "quantity": "500 ml", "portions": 6},
+                      {"item": "Œufs", "quantity": "3", "portions": 6},
+                      {"item": "Beurre fondu", "quantity": "100 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Macarons",
+                    "categorie": "Dessert",
+                    "image":"https://www.chocoolat.fr/wp-content/uploads/2025/03/1743294014-recette-de-macarons-chocolat-praline-1024x585.jpg",
+                    "ingredients": [
+                      {"item": "Poudre d’amande", "quantity": "150 g", "portions": 6},
+                      {"item": "Sucre glace", "quantity": "150 g", "portions": 6},
+                      {"item": "Blancs d’œufs", "quantity": "3", "portions": 6},
+                      {"item": "Ganache au chocolat", "quantity": "200 g", "portions": 6}
+                    ]
+                  },
+                  {
+                    "name": "Glace à la vanille maison",
+                    "categorie": "Dessert",
+                    "image":"https://www.mademoisellecuisine.com/wp-content/uploads/sites/2/2015/08/glace-vanille-maison.jpg",
+                    "ingredients": [
+                      {"item": "Lait entier", "quantity": "500 ml", "portions": 6},
+                      {"item": "Crème liquide", "quantity": "200 ml", "portions": 6},
+                      {"item": "Jaunes d’œufs", "quantity": "4", "portions": 6},
+                      {"item": "Sucre", "quantity": "100 g", "portions": 6}
+                    ]
+                  }
+                  
+                  
+                  
+                  
+                  
+                ]
+              
+            
+            
+          
+        
+        
+        
+      
+    
+  
